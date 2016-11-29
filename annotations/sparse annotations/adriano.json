@@ -1,6 +1,6 @@
 [
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_01973.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 384.0, 
@@ -37,10 +37,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_01973.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_01974.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 271.0, 
@@ -83,10 +83,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_01974.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02014.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 272.0, 
@@ -129,10 +129,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02014.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02038.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 262.422960123538, 
@@ -175,10 +175,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02038.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02053.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 174.55282867945743, 
@@ -221,10 +221,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02053.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02055.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 324.16953897613524, 
@@ -267,10 +267,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02055.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02067.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 242.23657857557362, 
@@ -313,10 +313,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02067.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02075.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 435.78835459429166, 
@@ -359,10 +359,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02075.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02104.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 193.5517760187181, 
@@ -405,10 +405,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02104.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02111.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 279.04703904539116, 
@@ -459,10 +459,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02111.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02113.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 326.5444073935429, 
@@ -505,10 +505,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02113.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02121.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 160.30361817501193, 
@@ -551,10 +551,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02121.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02149.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 213.73815756668256, 
@@ -597,10 +597,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02149.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02150.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 255.29835487131533, 
@@ -643,10 +643,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02150.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02165.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 187.61460497519914, 
@@ -689,10 +689,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02165.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02173.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 181.67743393168018, 
@@ -735,10 +735,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02173.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02179.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 191.17690760131052, 
@@ -781,10 +781,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02179.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02199.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 123.49315770519436, 
@@ -827,10 +827,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02199.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02218.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 380.06206717982275, 
@@ -873,10 +873,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02218.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02219.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 341.5535757915588, 
@@ -919,10 +919,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02219.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02220.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 328.15931791738, 
@@ -965,10 +965,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02220.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02221.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 147.3368366159666, 
@@ -1011,10 +1011,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02221.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02225.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 356.6221159000099, 
@@ -1057,10 +1057,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02225.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02247.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 287.9765442948436, 
@@ -1103,10 +1103,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02247.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02255.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 256.16518184366913, 
@@ -1149,10 +1149,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02255.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02258.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 381.73634941409506, 
@@ -1195,10 +1195,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02258.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02262.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 267.88515748357554, 
@@ -1241,10 +1241,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02262.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02274.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 127.24544980469835, 
@@ -1287,10 +1287,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02274.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02275.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 267.88515748357554, 
@@ -1333,10 +1333,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02275.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02278.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 313.09077780892886, 
@@ -1379,10 +1379,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02278.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02295.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 180.82248130141346, 
@@ -1425,10 +1425,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02295.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02308.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 326.48503568310764, 
@@ -1471,10 +1471,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02308.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02311.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 331.5078823859247, 
@@ -1517,10 +1517,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02311.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02351.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 95.43408735352375, 
@@ -1563,10 +1563,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02351.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02355.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 271.2337219521202, 
@@ -1609,10 +1609,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02355.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02364.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 149.01111885023892, 
@@ -1655,10 +1655,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02364.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02365.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 282.95369759202663, 
@@ -1701,10 +1701,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02365.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02368.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 271.23372195212016, 
@@ -1747,10 +1747,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02368.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02371.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 128.91973203897066, 
@@ -1793,10 +1793,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02371.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02387.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 445.35907431644426, 
@@ -1839,10 +1839,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02387.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02411.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 301.3708021690224, 
@@ -1885,10 +1885,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02411.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02427.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 324.8107534488353, 
@@ -1931,10 +1931,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02427.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02438.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 143.98827214742187, 
@@ -1977,10 +1977,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02438.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02449.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 145.66255438169418, 
@@ -2023,10 +2023,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02449.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02450.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 269.5594397178479, 
@@ -2069,10 +2069,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02450.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02457.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 177.47391683286878, 
@@ -2115,10 +2115,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02457.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02463.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 267.8851574835755, 
@@ -2161,10 +2161,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02463.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02485.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 271.2337219521202, 
@@ -2207,10 +2207,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02485.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02493.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 105.47978075915785, 
@@ -2253,10 +2253,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02493.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02500.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 227.7023838610392, 
@@ -2299,10 +2299,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02500.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02505.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 328.15931791738006, 
@@ -2345,10 +2345,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02505.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02515.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 311.41649557465655, 
@@ -2391,10 +2391,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02515.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02516.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "y": 353.2735514314652, 
@@ -2437,10 +2437,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02516.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02525.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 361.6449626028269, 
@@ -2483,10 +2483,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02525.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02550.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 264.53659301503086, 
@@ -2529,10 +2529,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02550.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02559.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 252.81661737512434, 
@@ -2575,10 +2575,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02559.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02562.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 189.1938924727752, 
@@ -2621,10 +2621,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02562.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02579.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 236.07379503240094, 
@@ -2667,10 +2667,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02579.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02585.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 172.45107013005173, 
@@ -2713,10 +2713,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02585.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02592.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 226.02810162676684, 
@@ -2759,10 +2759,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02592.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02597.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 411.87342963099735, 
@@ -2805,10 +2805,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02597.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02626.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 236.07379503240094, 
@@ -2843,10 +2843,10 @@
                 "class": "low_fin"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02626.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02633.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 187.51961023850282, 
@@ -2889,10 +2889,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02633.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02642.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 276.25656865493727, 
@@ -2935,10 +2935,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02642.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02652.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 232.7252305638562, 
@@ -2981,10 +2981,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02652.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02673.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 292.99939099766067, 
@@ -3027,10 +3027,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02673.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02690.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 187.51961023850288, 
@@ -3073,10 +3073,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02690.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02707.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 306.3936488718395, 
@@ -3119,10 +3119,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02707.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02712.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 231.0509483295839, 
@@ -3165,10 +3165,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02712.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02713.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 239.4223595009456, 
@@ -3211,10 +3211,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02713.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02721.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 149.01111885023886, 
@@ -3257,10 +3257,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02721.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02727.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 226.0281016267668, 
@@ -3303,10 +3303,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02727.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02730.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 145.66255438169418, 
@@ -3349,10 +3349,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02730.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02748.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 239.42235950094562, 
@@ -3395,10 +3395,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02748.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02756.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 185.8453280042305, 
@@ -3441,10 +3441,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02756.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02785.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 179.14819906714112, 
@@ -3487,10 +3487,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02785.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02787.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 165.75394119296232, 
@@ -3533,10 +3533,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02787.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02806.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 202.58815034695397, 
@@ -3585,10 +3585,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02806.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02809.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 323.136471214563, 
@@ -3631,10 +3631,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02809.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02845.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 282.95369759202663, 
@@ -3677,10 +3677,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02845.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02846.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "y": 154.0339655530559, 
@@ -3729,10 +3729,10 @@
                 "class": "fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02846.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02853.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 226.02810162676684, 
@@ -3775,10 +3775,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02853.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02858.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 170.77678789577936, 
@@ -3821,10 +3821,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02858.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02863.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 221.00525492394974, 
@@ -3867,10 +3867,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02863.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02884.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 334.85644685446937, 
@@ -3913,10 +3913,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02884.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02897.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 231.05094832958386, 
@@ -3959,10 +3959,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02897.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02905.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 200.9138681126816, 
@@ -4005,10 +4005,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02905.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02917.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 257.83946407794144, 
@@ -4051,10 +4051,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02917.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02918.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 346.5764224943758, 
@@ -4097,10 +4097,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02918.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02919.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 321.4621889802906, 
@@ -4143,10 +4143,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02919.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02934.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 122.22260310188132, 
@@ -4189,10 +4189,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02934.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02958.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 237.74807726667325, 
@@ -4235,10 +4235,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02958.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02962.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 436.9876631450825, 
@@ -4281,10 +4281,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02962.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02966.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 301.3708021690225, 
@@ -4327,10 +4327,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02966.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02968.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 363.3192448370993, 
@@ -4373,10 +4373,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02968.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02976.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 341.5535757915588, 
@@ -4419,10 +4419,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02976.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02986.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 364.9935270713716, 
@@ -4465,10 +4465,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02986.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_02990.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 294.6736732319331, 
@@ -4511,10 +4511,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_02990.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03004.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 174.12535236432404, 
@@ -4557,10 +4557,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03004.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03007.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 140.6397076788772, 
@@ -4603,10 +4603,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03007.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03015.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 318.11362451174585, 
@@ -4649,10 +4649,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03015.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03035.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 308.0679311061118, 
@@ -4695,10 +4695,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03035.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03046.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 254.4908996093967, 
@@ -4741,10 +4741,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03046.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03062.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 202.58815034695402, 
@@ -4787,10 +4787,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03062.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03063.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 271.2337219521202, 
@@ -4833,10 +4833,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03063.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03065.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 130.5940142732431, 
@@ -4879,10 +4879,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03065.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03081.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 386.7591961169121, 
@@ -4925,10 +4925,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03081.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03086.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 284.627979826299, 
@@ -4971,10 +4971,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03086.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03094.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 331.5078823859247, 
@@ -5017,10 +5017,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03094.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03096.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 180.8224813014134, 
@@ -5063,10 +5063,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03096.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03100.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 247.7937706723074, 
@@ -5109,10 +5109,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03100.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03101.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 329.8336001516524, 
@@ -5155,10 +5155,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03101.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03121.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 311.4164955746565, 
@@ -5201,10 +5201,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03121.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03127.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 167.42822342723468, 
@@ -5247,10 +5247,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03127.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03136.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 132.2682965075154, 
@@ -5293,10 +5293,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03136.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03157.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 294.6736732319331, 
@@ -5339,10 +5339,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03157.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03160.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 328.15931791738, 
@@ -5385,10 +5385,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03160.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03183.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 83.71411171361734, 
@@ -5431,10 +5431,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03183.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03185.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 338.20501132301405, 
@@ -5477,10 +5477,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03185.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03189.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 279.6051331234819, 
@@ -5523,10 +5523,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03189.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03196.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 336.53072908874174, 
@@ -5569,10 +5569,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03196.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03198.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 354.94783366573756, 
@@ -5615,10 +5615,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03198.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03211.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 256.1651818436691, 
@@ -5661,10 +5661,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03211.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03217.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 254.4908996093967, 
@@ -5707,10 +5707,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03217.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03242.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 339.87929355728636, 
@@ -5753,10 +5753,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03242.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03244.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 130.5940142732431, 
@@ -5799,10 +5799,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03244.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03253.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 140.63970767887713, 
@@ -5845,10 +5845,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03253.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03266.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 259.5137463122138, 
@@ -5891,10 +5891,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03266.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03276.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 304.7193666375671, 
@@ -5937,10 +5937,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03276.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03278.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 267.88515748357554, 
@@ -5983,10 +5983,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03278.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03301.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 361.6449626028269, 
@@ -6029,10 +6029,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03301.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03313.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 256.1651818436691, 
@@ -6075,10 +6075,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03313.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03325.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 187.51961023850288, 
@@ -6121,10 +6121,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03325.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03327.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 137.2911432103324, 
@@ -6167,10 +6167,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03327.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03340.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 271.23372195212016, 
@@ -6213,10 +6213,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03340.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03367.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 152.35968331878354, 
@@ -6259,10 +6259,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03367.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03372.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 443.6847920821719, 
@@ -6305,10 +6305,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03372.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03388.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 190.86817470704761, 
@@ -6351,10 +6351,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03388.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03396.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 289.65082652911605, 
@@ -6397,10 +6397,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03396.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03400.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 212.633843752588, 
@@ -6443,10 +6443,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03400.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03407.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 140.63970767887713, 
@@ -6489,10 +6489,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03407.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03430.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 164.07965895869006, 
@@ -6535,10 +6535,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03430.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03437.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 135.61686097606008, 
@@ -6581,10 +6581,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03437.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03460.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 353.2735514314652, 
@@ -6627,10 +6627,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03460.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03464.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 356.6221159000098, 
@@ -6673,10 +6673,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03464.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03477.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 246.119488438035, 
@@ -6719,10 +6719,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03477.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03480.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 118.87403863333662, 
@@ -6759,10 +6759,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03480.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03485.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 274.5822864206649, 
@@ -6799,10 +6799,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03485.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03505.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 292.9993909976607, 
@@ -6839,10 +6839,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03505.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03514.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 254.49089960939673, 
@@ -6879,10 +6879,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03514.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03540.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 316.43934227747354, 
@@ -6919,10 +6919,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03540.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03541.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 262.86231078075843, 
@@ -6965,10 +6965,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03541.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03543.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 174.12535236432404, 
@@ -7011,10 +7011,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03543.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03558.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 113.85119193051963, 
@@ -7057,10 +7057,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03558.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03560.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 348.2507047286482, 
@@ -7103,10 +7103,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03560.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03567.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 323.1364712145629, 
@@ -7149,10 +7149,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03567.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03568.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 174.12535236432416, 
@@ -7195,10 +7195,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03568.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03585.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 292.9993909976607, 
@@ -7241,10 +7241,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03585.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03590.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 132.2682965075154, 
@@ -7287,10 +7287,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03590.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03596.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 356.6221159000099, 
@@ -7333,10 +7333,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03596.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03604.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 256.1651818436691, 
@@ -7379,10 +7379,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03604.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03607.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 174.1253523643241, 
@@ -7425,10 +7425,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03607.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03622.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 252.8166173751244, 
@@ -7471,10 +7471,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03622.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03649.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 122.22260310188136, 
@@ -7517,10 +7517,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03649.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03651.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 128.91973203897072, 
@@ -7563,10 +7563,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03651.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03654.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 140.63970767887713, 
@@ -7609,10 +7609,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03654.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03657.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 286.30226206057125, 
@@ -7655,10 +7655,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03657.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03668.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 262.86231078075843, 
@@ -7701,10 +7701,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03668.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03675.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 321.46218898029053, 
@@ -7747,10 +7747,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03675.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03710.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 287.9765442948437, 
@@ -7793,10 +7793,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03710.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03721.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 287.97654429484373, 
@@ -7839,10 +7839,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03721.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03753.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 118.87403863333662, 
@@ -7885,10 +7885,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03753.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03755.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 115.525474164792, 
@@ -7931,10 +7931,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03755.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03756.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 231.0509483295839, 
@@ -7977,10 +7977,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03756.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03779.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 172.45107013005173, 
@@ -8023,10 +8023,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03779.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03782.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 195.89102140986455, 
@@ -8069,10 +8069,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03782.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03787.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 368.3420915399163, 
@@ -8115,10 +8115,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03787.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03819.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 271.2337219521202, 
@@ -8161,10 +8161,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03819.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03824.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 249.46805290657966, 
@@ -8207,10 +8207,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03824.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03856.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 289.65082652911593, 
@@ -8253,10 +8253,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03856.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03898.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 354.9478336657375, 
@@ -8299,10 +8299,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03898.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03911.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 341.55357579155884, 
@@ -8345,10 +8345,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03911.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03921.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 381.7363494140951, 
@@ -8391,10 +8391,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03921.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03938.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 185.8453280042305, 
@@ -8437,10 +8437,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03938.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03939.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 157.3825300216006, 
@@ -8483,10 +8483,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03939.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03947.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 292.9993909976607, 
@@ -8529,10 +8529,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03947.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03948.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 222.6795371582221, 
@@ -8575,10 +8575,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03948.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03950.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 222.67953715822213, 
@@ -8621,10 +8621,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03950.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03963.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 234.39951279812863, 
@@ -8667,10 +8667,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03963.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03968.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 333.182164620197, 
@@ -8713,10 +8713,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03968.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_03999.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 262.8623107807585, 
@@ -8759,10 +8759,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_03999.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_04021.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 232.7252305638562, 
@@ -8805,10 +8805,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_04021.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_04041.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 418.57055856808665, 
@@ -8851,10 +8851,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_04041.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_04046.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 138.96542544460476, 
@@ -8897,10 +8897,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_04046.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_04049.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 262.86231078075843, 
@@ -8943,10 +8943,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_04049.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_04077.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 272.9080041863926, 
@@ -8989,10 +8989,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_04077.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_04082.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 190.8681747070475, 
@@ -9035,10 +9035,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_04082.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_04083.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 272.90800418639253, 
@@ -9081,10 +9081,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_04083.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_04087.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 154.0339655530559, 
@@ -9127,10 +9127,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_04087.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_04096.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 281.2794153577543, 
@@ -9173,10 +9173,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_04096.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_04097.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 154.0339655530559, 
@@ -9219,10 +9219,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_04097.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_04113.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 256.16518184366913, 
@@ -9265,10 +9265,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_04113.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_04120.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 323.13647121456296, 
@@ -9311,10 +9311,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_04120.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_04148.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 154.03396555305596, 
@@ -9357,10 +9357,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_04148.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_04159.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 224.35381939249453, 
@@ -9403,10 +9403,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_04159.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_04208.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 310.14360000000005, 
@@ -9449,10 +9449,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_04208.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_04217.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 200.79810000000003, 
@@ -9495,10 +9495,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_04217.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_04224.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 192.84570000000008, 
@@ -9541,10 +9541,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_04224.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_04230.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 174.95280000000002, 
@@ -9587,10 +9587,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_04230.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_04236.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 459.25110000000006, 
@@ -9633,10 +9633,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_04236.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_04241.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 260.44110000000006, 
@@ -9679,10 +9679,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_04241.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_04249.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 127.23840000000007, 
@@ -9725,10 +9725,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_04249.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_04255.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 337.9770000000001, 
@@ -9771,10 +9771,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_04255.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_04258.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 339.9651000000001, 
@@ -9817,10 +9817,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_04258.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_04267.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 343.94130000000007, 
@@ -9863,10 +9863,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_04267.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_04273.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 220.67910000000006, 
@@ -9909,10 +9909,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_04273.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_04280.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 258.45300000000003, 
@@ -9955,10 +9955,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_04280.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_04281.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 101.39310000000006, 
@@ -10001,10 +10001,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_04281.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_04292.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 214.71480000000003, 
@@ -10047,10 +10047,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_04292.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_04302.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 296.2269000000001, 
@@ -10093,10 +10093,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_04302.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_04316.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 347.91750000000013, 
@@ -10139,10 +10139,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_04316.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_04317.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 214.71480000000003, 
@@ -10185,10 +10185,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_04317.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_04319.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 337.9770000000001, 
@@ -10231,10 +10231,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_04319.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_04331.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 445.33440000000013, 
@@ -10277,10 +10277,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_04331.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_04355.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 165.01230000000004, 
@@ -10323,10 +10323,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_04355.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_04360.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 165.01229999999998, 
@@ -10369,10 +10369,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_04360.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_04364.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 184.89330000000007, 
@@ -10415,10 +10415,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_04364.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_04367.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 216.70290000000003, 
@@ -10461,10 +10461,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_04367.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_04373.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 310.14360000000005, 
@@ -10507,10 +10507,10 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_04373.jpg"
     }, 
     {
-        "filename": "/home/terminale7/Documents/competition/train/YFT/img_04381.jpg", 
+        "class": "image", 
         "annotations": [
             {
                 "height": 271.23372195212016, 
@@ -10553,6 +10553,6 @@
                 "class": "non_fish"
             }
         ], 
-        "class": "image"
+        "filename": "/home/terminale5/NemoChase_Project/data/train/YFT/img_04381.jpg"
     }
 ]
