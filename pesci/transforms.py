@@ -167,7 +167,7 @@ def fish_crop(image, points, size=(272, 136), length=1.2):
         raise ValueError("Testa e coda coincidono")
     right = (head - tail) / distance
     down = np.array([-right[1], right[0]])
-    if (low - up) @ down < 0:
+    if (low - up) @ down < 0:  # con pinne ignote (NaN) il verso resta quello della foto
         down = -down
     matrix = np.column_stack((right, down)) * length * distance / size[0]
     return _apply_view(image, matrix, (head + tail) / 2 - matrix @ np.array(size) / 2, size)

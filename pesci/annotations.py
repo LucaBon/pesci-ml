@@ -46,9 +46,10 @@ class Point:
 
 @dataclass(frozen=True)
 class ImageAnnotation:
-    species: str
+    species: str  # cartella della foto, cioè l'etichetta della competizione
     filename: str
     shapes: tuple
+    fish_species: str | None = None  # specie di questo pesce, se diversa dalla cartella
 
     @property
     def key(self):
@@ -57,7 +58,8 @@ class ImageAnnotation:
 
     @property
     def label(self):
-        return LABELS[self.species]
+        """Etichetta del pesce, che può essere diversa da quella della foto."""
+        return LABELS[self.fish_species or self.species]
 
     def path(self, images_dir):
         return Path(images_dir) / self.species / self.filename
@@ -87,8 +89,11 @@ def parse_image(raw):
     parts = raw["filename"].replace("\\", "/").split("/")
     if len(parts) < 2 or parts[-2] not in LABELS:
         raise ValueError(f"Specie non riconosciuta nel percorso: {raw['filename']!r}")
+    fish_species = raw.get("species")
+    if fish_species is not None and fish_species not in LABELS:
+        raise ValueError(f"Specie del pesce non riconosciuta: {fish_species!r}")
     return ImageAnnotation(parts[-2], parts[-1],
-                           tuple(_parse_shape(shape) for shape in raw["annotations"]))
+                           tuple(_parse_shape(shape) for shape in raw["annotations"]), fish_species)
 
 
 def load(path):
@@ -103,6 +108,7 @@ def save(items, path):
         return {"class": shape.name, "type": kind, **values}
 
     data = [{"class": "image", "filename": item.key,
+             **({"species": item.fish_species} if item.fish_species else {}),
              "annotations": [shape_dict(shape) for shape in item.shapes]} for item in items]
     with open(path, "w", encoding="utf-8") as target:
         json.dump(data, target, indent=4)
@@ -113,7 +119,9 @@ def problems(item, image_size=None):
     found = []
     counts = Counter(shape.name for shape in item.shapes)
     for name in RECT_CLASSES + POINT_CLASSES:
-        if counts[name] != 1:
+        # Pinne e sfondo sono facoltativi: mancano nei pesci aggiunti con la revisione.
+        optional = name in ("up_fin", "low_fin", "non_fish")
+        if counts[name] > 1 or (counts[name] == 0 and not optional):
             found.append(f"{name}: {counts[name]} annotazioni invece di 1")
 
     for shape in item.shapes:

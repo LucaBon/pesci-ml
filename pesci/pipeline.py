@@ -40,18 +40,21 @@ class Pipeline(nn.Module):
         options = {"pretrained": pretrained, "pretrained_file": pretrained_file}
         return cls(FishDetector(backbone, **options), CropNet(backbone, **options))
 
-    def fit(self, photos, items, images_dir, detector_epochs=6, epochs=5, seed=0, log=print):
-        """Addestra i due modelli sulle foto indicate; items sono le annotazioni di tutte le foto."""
+    def fit(self, photos, items, images_dir, detector_epochs=6, epochs=5, seed=0, log=print,
+            uncertain=()):
+        """Addestra i due modelli sulle foto indicate; items sono le annotazioni di tutte le foto.
+
+        uncertain sono i possibili pesci che il rilevatore deve ignorare.
+        """
         keys = {photo.key for photo in photos}
         items = [item for item in items if item.key in keys]
-        points = {}
-        for item in items:
-            points.setdefault(item.key, fish_points(item))
+        points, doubts = _by_photo(items), _by_photo(uncertain)
         # Una foto con un pesce non annotato insegnerebbe al rilevatore che lì non c'è nulla.
         usable = [p for p in photos if p.label == NOF or p.key in points]
         train_detector(self.detector, FishDataset(
             [images_dir / p.key for p in usable], [points.get(p.key) for p in usable],
-            self.detector.settings["size"], training=True, seed=seed), epochs=detector_epochs, log=log)
+            self.detector.settings["size"], training=True, seed=seed,
+            uncertain=[doubts.get(p.key) for p in usable]), epochs=detector_epochs, log=log)
 
         labels = [item.label for item in items]
         crops = CropDataset([item.path(images_dir) for item in items], map(fish_points, items),
@@ -66,6 +69,7 @@ class Pipeline(nn.Module):
             chosen = paths[start:start + group]
             scores, points = detect(
                 self.detector, FishDataset(chosen, size=self.detector.settings["size"]))
+            scores, points = scores[:, 0], points[:, 0]
             crops = CropDataset(chosen, points, size=self.classifier.settings["size"])
             # Il rilevatore confonde spesso sopra e sotto: si classificano entrambi i versi.
             species = (predict(self.classifier, crops)
@@ -88,6 +92,13 @@ class Pipeline(nn.Module):
                     CropNet(**data["classifier"], pretrained=False), data["calibration"])
         model.load_state_dict(data["weights"])
         return model.eval()
+
+
+def _by_photo(items):
+    groups = {}
+    for item in items:
+        groups.setdefault(item.key, []).append(fish_points(item))
+    return groups
 
 
 class _UpsideDown(torch.utils.data.Dataset):

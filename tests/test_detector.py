@@ -4,7 +4,8 @@ import torch
 from PIL import Image, ImageDraw
 
 from pesci import transforms
-from pesci.detector import FishDataset, FishDetector, detect, detection_loss, train_detector
+from pesci.detector import (
+    FISH, NO_FISH, UNCERTAIN, FishDataset, FishDetector, detect, detection_loss, train_detector)
 
 POINTS = np.array([(70, 40), (30, 40), (50, 30), (50, 50)], dtype=np.float32)
 
@@ -42,18 +43,60 @@ def test_normalize_colors_removes_a_colour_cast():
     assert means == pytest.approx([118] * 3, abs=1)
 
 
-def test_loss_is_low_only_for_the_right_answer():
-    points, present = torch.tensor(POINTS)[None] * 2, torch.tensor([True])
+def right_answer(*fishes):
+    """Uscita perfetta della rete per i pesci indicati, su una foto 200 x 160."""
     scores, offsets = torch.full((1, 20, 25), -8.0), torch.zeros(1, 8, 20, 25)
-    empty = detection_loss(scores, offsets, points, torch.tensor([False]))
-    missed = detection_loss(scores, offsets, points, present)
-    centre = points[0, :2].mean(0)
     grid = torch.stack(torch.meshgrid(torch.arange(20), torch.arange(25), indexing="ij")[::-1])
     cells = (grid + 0.5) * 8
-    scores[0, (cells - centre[:, None, None]).norm(dim=0) < 8] = 8.0
-    offsets[0] = ((points[0, :, :, None, None] - cells[None]) / 8).flatten(0, 1)
-    assert empty < 0.01
-    assert detection_loss(scores, offsets, points, present) < 0.1 < missed
+    distances = torch.stack([(cells - f[:2].mean(0)[:, None, None]).norm(dim=0) for f in fishes])
+    scores[0, distances.amin(0) < 4.6] = 8.0
+    chosen = torch.stack(fishes)[distances.argmin(0)].permute(2, 3, 0, 1)
+    offsets[0] = ((chosen - cells[None]) / 8).flatten(0, 1)
+    return scores, offsets
+
+
+def test_loss_is_low_only_for_the_right_answer():
+    points = torch.tensor(POINTS) * 2
+    nothing = torch.full((1, 20, 25), -8.0), torch.zeros(1, 8, 20, 25)
+    assert detection_loss(*nothing, points[None, None], torch.tensor([[NO_FISH]])) < 0.01
+    missed = detection_loss(*nothing, points[None, None], torch.tensor([[FISH]]))
+    assert detection_loss(*right_answer(points), points[None, None], torch.tensor([[FISH]])) < 0.1 < missed
+
+
+def test_loss_with_more_fish_unknown_fins_and_uncertain_ones():
+    first = torch.tensor(POINTS)
+    second = first + torch.tensor([90.0, 60.0])
+    second[2:] = torch.nan
+    pair = torch.stack((first, second))[None]
+    seen = right_answer(first, second.nan_to_num(0))
+    assert detection_loss(*seen, pair, torch.tensor([[FISH, FISH]])) < 0.1
+    # Un pesce vero non annotato viene punito come errore; se è segnato come incerto, no.
+    assert detection_loss(*seen, pair, torch.tensor([[FISH, NO_FISH]])) > 5
+    assert detection_loss(*seen, pair, torch.tensor([[FISH, UNCERTAIN]])) < 0.1
+
+
+def test_loss_gradient_is_finite_with_unknown_fins():
+    points = torch.tensor(POINTS)[None, None].clone()
+    points[..., 2:, :] = torch.nan
+    scores, offsets = torch.zeros(1, 20, 25, requires_grad=True), torch.zeros(1, 8, 20, 25, requires_grad=True)
+    detection_loss(scores, offsets, points, torch.tensor([[FISH]])).backward()
+    assert scores.grad.isfinite().all() and offsets.grad.isfinite().all()
+
+
+def test_detect_separates_two_fish_in_the_same_photo(tmp_path):
+    path = tmp_path / "a.png"
+    Image.new("RGB", (400, 320)).save(path)  # il doppio della dimensione di lavoro
+    first = torch.tensor(POINTS)
+    second = first + torch.tensor([90.0, 60.0])
+
+    class Perfect(torch.nn.Conv2d):
+        def forward(self, images):
+            return right_answer(first, second)
+
+    scores, points = detect(Perfect(1, 1, 1), FishDataset([path], size=(200, 160)), most=3)
+    assert (scores[0] > 0.9).tolist()[:2] == [True, True] and scores[0, 2] < 0.01
+    found = sorted(points[0, :2].tolist())
+    assert np.allclose(found, np.stack((first, second)) * 2, atol=0.01)
 
 
 def test_detector_finds_a_simple_fish(tmp_path):
@@ -78,6 +121,7 @@ def test_detector_finds_a_simple_fish(tmp_path):
     assert history[-1] < history[0] / 3
     scores, found = detect(model, FishDataset(paths, size=(128, 64)))
     fish = np.array([p is not None for p in points])
+    scores, found = scores[:, 0], found[:, 0]
     assert scores[fish].min() > scores[~fish].max()
     errors = [np.linalg.norm(a[:2].mean(0) - b[:2].mean(0)) for a, b in zip(found, points) if b is not None]
     assert np.median(errors) < 15

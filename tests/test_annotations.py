@@ -1,4 +1,5 @@
 import json
+from dataclasses import replace
 
 import pytest
 
@@ -45,8 +46,17 @@ def test_merged_file_is_the_merge_of_the_definitive_one():
     assert annotations.load(ANNOTATIONS_FILE) == merged
     assert (len(items), len(merged), len(discarded)) == (3519, 3311, 208)
     assert {i.key for i in items} == {i.key for i in merged}
-    # In questa foto ogni non_fish copriva l'altro pesce: manca finché non lo si riannota.
-    assert [i.key for i in merged if annotations.problems(i)] == ["YFT/img_03313.jpg"] * 2
+    assert [i.key for i in merged if annotations.problems(i)] == []
+    # In questa foto ogni non_fish copriva l'altro pesce: è facoltativo, quindi non è un problema.
+    assert [i.key for i in merged if all(s.name != "non_fish" for s in i.shapes)] == ["YFT/img_03313.jpg"] * 2
+
+
+def test_a_fish_can_have_its_own_species(tmp_path):
+    item = replace(make("OTHER", up_fin=None, low_fin=None, non_fish=None), fish_species="ALB")
+    annotations.save([item], tmp_path / "a.json")
+    assert annotations.load(tmp_path / "a.json") == [item]
+    assert (item.key, item.label) == ("OTHER/img_1.jpg", LABELS["ALB"])
+    assert annotations.problems(item) == []
 
 
 def test_iou():
