@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Foto della competizione e risultati: non vanno nel repository
+/data/
+/runs/
+*.pt
+*.h5
+*.pkl
