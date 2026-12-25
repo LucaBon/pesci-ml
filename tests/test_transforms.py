@@ -93,3 +93,19 @@ def test_augment_keeps_brightness(rng):
         result = transforms.augment(image, rng)
         assert result.shape == image.shape
         assert 114 <= np.median(result) <= 142
+
+
+def test_augment_photo_keeps_most_of_the_photo_visible(rng):
+    image = np.full((224, 384, 3), 128, np.uint8)
+    for _ in range(20):
+        result = transforms.augment_photo(image, rng)
+        assert result.shape == image.shape and result.dtype == np.uint8
+        assert (result.max(2) > 60).mean() > 0.6
+
+
+def test_augment_photo_without_changes_is_the_photo_or_a_mirror(rng):
+    image = rng.integers(0, 256, (20, 30, 3), dtype=np.uint8)
+    mirrors = [image[::y, ::x] for x in (1, -1) for y in (1, -1)]
+    for _ in range(10):
+        result = transforms.augment_photo(image, rng, 0, 0, 0, 0)
+        assert any(np.array_equal(result, mirror) for mirror in mirrors)

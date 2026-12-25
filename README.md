@@ -5,8 +5,11 @@ Pesci pesci, pesci in ogni dove.
 Riconoscimento della specie dei pesci nelle foto scattate sui pescherecci, nato nel 2016
 per una competizione Kaggle. Le classi sono ALB, BET, DOL, LAG, NoF (nessun pesce), OTHER, SHARK e YFT.
 
-Da ogni foto annotata si ricava una "foto passaporto": il pesce ritagliato, orizzontale, con la
-testa a destra e la pinna superiore in alto. Una rete convoluzionale ne riconosce la specie.
+Ci sono due classificatori:
+
+- **foto intera** (`train`, `predict`): una rete pre-addestrata su ImageNet che riconosce tutte le classi, NoF comprese;
+- **foto passaporto** (`train-passport`): la rete del 2016, sul pesce ritagliato e raddrizzato con le annotazioni
+  manuali. Non può classificare foto nuove, perché mancano le annotazioni.
 
 ## Installazione
 
@@ -35,10 +38,13 @@ python -m pesci check                        # controlla le annotazioni (e le fo
 python -m pesci merge uniche.json            # tiene una sola annotazione per pesce
 python -m pesci show ALB/img_00003.jpg       # mostra annotazioni e foto passaporto
 python -m pesci sample 0.1 piccolo.json      # estrae il 10% di ogni specie
-python -m pesci train --test-fold 0           # addestra e stampa la matrice di confusione
+python -m pesci train --test-fold 0          # addestra e valuta sulle barche della parte 0
+python -m pesci train --all --output models/pesci.pt   # modello finale, con tutte le foto
+python -m pesci predict cartella/ esito.csv  # probabilità di ogni classe, nel formato di Kaggle
 ```
 
-Tutti accettano `--annotations` e `--images`.
+`python -m pesci COMANDO --help` elenca le opzioni. Il primo `train` scarica i pesi ImageNet da Hugging Face;
+senza accesso si può indicare un file già scaricato con `--pretrained-file`.
 
 ## Struttura
 
@@ -68,7 +74,4 @@ I file in `models/` passano da [Git LFS](https://git-lfs.com): dopo aver clonato
 
 ## Limiti attuali
 
-- La foto passaporto usa le annotazioni manuali: non si può ancora classificare una foto nuova.
-- Il modello addestrato non viene salvato.
-- Le foto NoF sono elencate in `annotations/splits.csv`, ma non hanno un pesce da ritagliare: il classificatore attuale non può usarle.
 - Quasi tutte le LAG vengono da una sola barca: con `--test-fold 1` il modello ne vede solo 4 in training.

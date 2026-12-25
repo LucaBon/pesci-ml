@@ -1,3 +1,5 @@
+import csv
+
 import numpy as np
 import pytest
 import torch
@@ -5,9 +7,10 @@ from PIL import Image
 
 from pesci import annotations, splits
 from pesci.__main__ import main
-from pesci.dataset import PassportDataset
-from pesci.model import FishNet
-from pesci.training import evaluate, train
+from pesci.config import CLASSES
+from pesci.dataset import PassportDataset, PhotoDataset
+from pesci.model import FishNet, PhotoNet
+from pesci.training import class_weights, evaluate, predict, train
 from test_annotations import make
 
 COLORS = {"ALB": (200, 40, 40), "LAG": (40, 40, 200)}
@@ -52,22 +55,67 @@ def test_training_learns_to_separate_two_species(photos):
     torch.manual_seed(0)
     train_items, test_items = splits.split(items, splits.load(folder / "splits.csv"), 0)
     model = FishNet()
-    test_set = PassportDataset(test_items, folder)
-    history = train(model, PassportDataset(train_items, folder, training=True), test_set,
+    history = train(model, PassportDataset(train_items, folder, training=True),
                     epochs=12, batch_size=8, log=lambda _: None)
-    _, accuracy, confusion = evaluate(model, test_set)
-    assert history[-1]["train_loss"] < history[0]["train_loss"]
-    assert accuracy == 1
+    probabilities = predict(model, PassportDataset(test_items, folder))
+    log_loss, accuracy, confusion = evaluate(probabilities, [i.label for i in test_items])
+    assert history[-1] < history[0]
+    assert accuracy == 1 and log_loss < 0.5
     assert confusion.sum() == len(test_items)
+
+
+def test_evaluate():
+    probabilities = torch.zeros(2, 8)
+    probabilities[0, 0] = 0.5
+    probabilities[0, 1] = 0.5 - 1e-3
+    probabilities[1, 2] = 1
+    log_loss, accuracy, confusion = evaluate(probabilities, [0, 2])
+    assert log_loss == pytest.approx(np.log(2) / 2, abs=1e-6)
+    assert accuracy == 1 and confusion[0, 0] == confusion[2, 2] == 1
+
+
+def test_class_weights_favour_rare_classes():
+    labels = [0] * 16 + [3] * 4
+    weights = class_weights(labels)
+    assert weights[3] == pytest.approx(2 * weights[0])
+    assert weights[labels].mean() == pytest.approx(1)
+    assert weights[1] == 0
+
+
+def test_photo_dataset(photos):
+    folder, items = photos
+    dataset = PhotoDataset([items[0].path(folder)], size=(64, 32), training=True)
+    image, label = dataset[0]
+    assert image.shape == (3, 32, 64) and label == -1
+
+
+def test_saved_model_gives_the_same_scores(tmp_path):
+    model = PhotoNet(size=(64, 64), pretrained=False).eval()
+    model.save(tmp_path / "m" / "model.pt")
+    loaded = PhotoNet.load(tmp_path / "m" / "model.pt")
+    images = torch.rand(2, 3, 64, 64)
+    assert loaded.settings == model.settings
+    assert torch.equal(model(images), loaded(images))
 
 
 def test_commands(photos, capsys):
     folder, _ = photos
     options = ["--annotations", str(folder / "a.json"), "--images", str(folder)]
     split = ["--splits", str(folder / "splits.csv")]
+    model, output = str(folder / "model.pt"), folder / "out.csv"
     assert main(["check", *options, *split]) == 0
     assert main(["sample", *options, "0.5", str(folder / "half.json")]) == 0
     assert len(annotations.load(folder / "half.json")) == 16
-    assert main(["train", *options, *split, "--epochs", "1"]) == 0
-    assert "Matrice di confusione" in capsys.readouterr().out
+    assert main(["train-passport", *options, *split, "--epochs", "1"]) == 0
+    assert main(["train", *options, *split, "--epochs", "1", "--no-pretrained",
+                 "--output", model]) == 0
+    assert capsys.readouterr().out.count("Matrice di confusione") == 2
+
+    assert main(["predict", str(folder / "ALB"), str(output), "--model", model]) == 0
+    with open(output) as source:
+        rows = list(csv.DictReader(source))
+    assert list(rows[0]) == ["image", *CLASSES] and len(rows) == 16
+    assert all(sum(float(r[c]) for c in CLASSES) == pytest.approx(1, abs=1e-4) for r in rows)
+
+    assert main(["predict", str(folder / "LAG"), str(output), "--model", "manca.pt"]) == 2
     assert main(["train", "--images", str(folder / "manca")]) == 2

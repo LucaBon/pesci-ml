@@ -110,3 +110,23 @@ def augment(image, rng, max_translation=0.2, max_degrees=5.0, max_color=0.1, max
     return rotate_translate(image, rng.uniform(-max_degrees, max_degrees),
                             int(distance * image.shape[1] * math.cos(direction)),
                             int(distance * image.shape[0] * math.sin(direction)))
+
+
+def augment_photo(image, rng, max_degrees=10.0, max_zoom=0.2, max_translation=0.1, max_color=0.3):
+    """Variazione casuale di una foto intera: specchiature, rotazione, zoom e colori.
+
+    I colori variano molto perché ogni barca ha una luce diversa.
+    """
+    height, width = image.shape[:2]
+    angle = math.radians(rng.uniform(-max_degrees, max_degrees))
+    zoom = rng.uniform(1 - max_zoom, 1 + max_zoom)
+    a, b = math.cos(angle) / zoom, math.sin(angle) / zoom
+    flip_x, flip_y = rng.choice((-1, 1), size=2)
+    matrix = np.array([[a * flip_x, b * flip_y], [-b * flip_x, a * flip_y]])
+    centre = np.array([width, height]) / 2
+    shift = rng.uniform(-max_translation, max_translation, size=2) * (width, height)
+    offset = centre + shift - matrix @ centre
+    coefficients = (*matrix[0], offset[0], *matrix[1], offset[1])
+    image = np.asarray(Image.fromarray(image).transform(
+        (width, height), Image.Transform.AFFINE, coefficients, Image.Resampling.BILINEAR))
+    return scale_colors(image, max_color, rng)
