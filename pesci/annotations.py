@@ -185,23 +185,3 @@ def sample(items, fraction, seed=0):
     rng = random.Random(seed)
     return [item for species in sorted(by_species)
             for item in rng.sample(by_species[species], int(fraction * len(by_species[species])))]
-
-
-def split(items, train_fraction=0.75, seed=0):
-    """Divide in training e test specie per specie.
-
-    Le annotazioni ripetute della stessa foto restano sempre dalla stessa parte.
-    """
-    if not 0 < train_fraction < 1:
-        raise ValueError("train_fraction deve essere tra 0 e 1, estremi esclusi")
-    keys = defaultdict(set)
-    for item in items:
-        keys[item.species].add(item.key)
-    rng = random.Random(seed)
-    train_keys = set()
-    for species in sorted(keys):
-        ordered = sorted(keys[species])
-        rng.shuffle(ordered)
-        train_keys.update(ordered[:int(train_fraction * len(ordered))])
-    return ([item for item in items if item.key in train_keys],
-            [item for item in items if item.key not in train_keys])

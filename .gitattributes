@@ -1,0 +1,2 @@
+# I modelli addestrati si salvano in models/ e passano da Git LFS.
+/models/** filter=lfs diff=lfs merge=lfs -text

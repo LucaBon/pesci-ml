@@ -102,11 +102,3 @@ def test_sample_keeps_species_proportions_and_is_repeatable():
     chosen = annotations.sample(items, 0.5, seed=1)
     assert [i.species for i in chosen] == ["ALB"] * 10 + ["LAG"] * 5
     assert chosen == annotations.sample(items, 0.5, seed=1)
-
-
-def test_split_never_separates_annotations_of_the_same_photo():
-    items = annotations.load(DEFINITIVE)  # contiene 213 foto ripetute
-    train, test = annotations.split(items)
-    assert len(train) + len(test) == len(items)
-    assert not {i.key for i in train} & {i.key for i in test}
-    assert {i.species for i in train} == {i.species for i in test}

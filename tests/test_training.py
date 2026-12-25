@@ -3,7 +3,7 @@ import pytest
 import torch
 from PIL import Image
 
-from pesci import annotations
+from pesci import annotations, splits
 from pesci.__main__ import main
 from pesci.dataset import PassportDataset
 from pesci.model import FishNet
@@ -26,6 +26,8 @@ def photos(tmp_path):
             Image.fromarray(image).save(item.path(tmp_path))
             items.append(item)
     annotations.save(items, tmp_path / "a.json")
+    rows = [f"{item.key},A{i % 4},{i % 4}" for i, item in enumerate(items)]
+    (tmp_path / "splits.csv").write_text("\n".join(["photo,boat,fold", *rows]))
     return tmp_path, items
 
 
@@ -48,7 +50,7 @@ def test_model_shape_and_repeatable_evaluation():
 def test_training_learns_to_separate_two_species(photos):
     folder, items = photos
     torch.manual_seed(0)
-    train_items, test_items = annotations.split(items)
+    train_items, test_items = splits.split(items, splits.load(folder / "splits.csv"), 0)
     model = FishNet()
     test_set = PassportDataset(test_items, folder)
     history = train(model, PassportDataset(train_items, folder, training=True), test_set,
@@ -62,9 +64,10 @@ def test_training_learns_to_separate_two_species(photos):
 def test_commands(photos, capsys):
     folder, _ = photos
     options = ["--annotations", str(folder / "a.json"), "--images", str(folder)]
-    assert main(["check", *options]) == 0
+    split = ["--splits", str(folder / "splits.csv")]
+    assert main(["check", *options, *split]) == 0
     assert main(["sample", *options, "0.5", str(folder / "half.json")]) == 0
     assert len(annotations.load(folder / "half.json")) == 16
-    assert main(["train", *options, "--epochs", "1"]) == 0
+    assert main(["train", *options, *split, "--epochs", "1"]) == 0
     assert "Matrice di confusione" in capsys.readouterr().out
     assert main(["train", "--images", str(folder / "manca")]) == 2

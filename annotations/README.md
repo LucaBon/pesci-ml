@@ -12,6 +12,9 @@ python -m pesci merge --annotations annotations/ALL_clean_definitive.json annota
 - in 5 foto descrivono due pesci diversi: restano entrambe, come voci separate con la stessa foto
   (YFT img_02199, img_02934, img_03136, img_03313, img_04021).
 
+`splits.csv` elenca tutte le foto di training, comprese 465 NoF e 6 senza annotazioni, con barca stimata
+e parte (`fold`) per la divisione training/test.
+
 Gli altri file sono versioni precedenti (`ALL.json`, `ALL_clean.json`), le annotazioni dei singoli
 autori (`sparse annotations/`) e gli elenchi di errori del 2016 (`badlists/`).
 

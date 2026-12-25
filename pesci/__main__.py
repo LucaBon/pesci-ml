@@ -4,8 +4,8 @@ import sys
 from collections import Counter
 from pathlib import Path
 
-from . import annotations
-from .config import ANNOTATIONS_FILE, CLASSES, IMAGES_DIR
+from . import annotations, splits
+from .config import ANNOTATIONS_FILE, CLASSES, IMAGES_DIR, SPLITS_FILE
 
 
 def check(args):
@@ -31,9 +31,15 @@ def check(args):
         else:
             good.append(item)
 
+    if use_images:
+        for photo in splits.load(args.splits):
+            if not (args.images / photo.key).is_file():
+                bad += 1
+                print(f"{photo.key}: elencata in {args.splits.name} ma mancante")
+
     species = Counter(item.species for item in items)
     repeated = sum(n > 1 for n in Counter(item.key for item in items).values())
-    print(f"\n{len(items)} annotazioni: {len(good)} corrette, {bad} con problemi")
+    print(f"\n{len(items)} annotazioni: {len(good)} corrette. Problemi: {bad}")
     print("Per specie: " + ", ".join(f"{name} {species[name]}" for name in CLASSES))
     print(f"Foto annotate più volte: {repeated}")
     if args.output:
@@ -78,10 +84,11 @@ def train(args):
     if not args.images.is_dir():
         raise FileNotFoundError(f"Cartella delle foto non trovata: {args.images}")
     torch.manual_seed(args.seed)
-    train_items, test_items = annotations.split(annotations.load(args.annotations), seed=args.seed)
+    train_items, test_items = splits.split(
+        annotations.load(args.annotations), splits.load(args.splits), args.test_fold)
     train_set = PassportDataset(train_items, args.images, training=True, seed=args.seed)
     test_set = PassportDataset(test_items, args.images)
-    print(f"Training: {len(train_set)} foto, test: {len(test_set)}")
+    print(f"Training: {len(train_set)} pesci, test: {len(test_set)} (parte {args.test_fold})")
     model = FishNet().to("cuda" if torch.cuda.is_available() else "cpu")
     fit(model, train_set, test_set, epochs=args.epochs, batch_size=args.batch_size, lr=args.lr)
     print("\nMatrice di confusione (righe: specie vera, colonne: prevista)")
@@ -99,6 +106,7 @@ def main(argv=None):
     commands = parser.add_subparsers(required=True)
 
     command = commands.add_parser("check", parents=[common], help="controlla le annotazioni")
+    command.add_argument("--splits", type=Path, default=SPLITS_FILE)
     command.add_argument("--output", type=Path, help="salva qui solo quelle corrette")
     command.set_defaults(run=check)
 
@@ -118,6 +126,8 @@ def main(argv=None):
     command.set_defaults(run=show)
 
     command = commands.add_parser("train", parents=[common], help="addestra il classificatore")
+    command.add_argument("--splits", type=Path, default=SPLITS_FILE)
+    command.add_argument("--test-fold", type=int, default=0, help="parte usata come test (0-3)")
     command.add_argument("--epochs", type=int, default=10)
     command.add_argument("--batch-size", type=int, default=32)
     command.add_argument("--lr", type=float, default=1e-3)

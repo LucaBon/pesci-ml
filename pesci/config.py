@@ -5,6 +5,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 ANNOTATIONS_FILE = ROOT / "annotations" / "ALL_merged.json"
 
+SPLITS_FILE = ROOT / "annotations" / "splits.csv"
+
 # Cartella che contiene le sottocartelle ALB, BET, ... con le foto.
 IMAGES_DIR = Path(os.environ.get("PESCI_IMAGES_DIR", ROOT / "data" / "train"))
 
