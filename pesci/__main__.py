@@ -95,9 +95,7 @@ def _report(probabilities, labels):
 def train(args):
     import torch
 
-    from .dataset import PhotoDataset
-    from .model import PhotoNet
-    from .training import class_weights, predict as probabilities, train as fit
+    from .pipeline import Pipeline
 
     if not args.images.is_dir():
         raise FileNotFoundError(f"Cartella delle foto non trovata: {args.images}")
@@ -106,21 +104,16 @@ def train(args):
     training, test = (photos, []) if args.all else splits.split(photos, photos, args.test_fold)
     print(f"Training: {len(training)} foto, test: {len(test)}")
 
-    def dataset(chosen, **options):
-        return PhotoDataset([args.images / photo.key for photo in chosen],
-                            [photo.label for photo in chosen], size=model.settings["size"], **options)
-
-    model = PhotoNet(args.backbone, pretrained=not args.no_pretrained,
-                     pretrained_file=args.pretrained_file).to(_device())
-    train_set = dataset(training, training=True, seed=args.seed)
-    fit(model, train_set, epochs=args.epochs, batch_size=args.batch_size, lr=args.lr,
-        weight_decay=0.02, weights=class_weights(train_set.labels), label_smoothing=0.1)
+    model = Pipeline.create(args.backbone, pretrained=not args.no_pretrained,
+                            pretrained_file=args.pretrained_file).to(_device())
+    model.fit(training, annotations.load(args.annotations), args.images,
+              detector_epochs=args.detector_epochs, epochs=args.epochs, seed=args.seed)
     if args.output:
         model.save(args.output)
         print(f"Modello salvato in {args.output}")
     if test:
-        test_set = dataset(test)
-        _report(probabilities(model, test_set), test_set.labels)
+        _report(model.predict([args.images / photo.key for photo in test]),
+                [photo.label for photo in test])
 
 
 def train_passport(args):
@@ -145,16 +138,13 @@ def train_passport(args):
 def predict(args):
     import csv
 
-    from .dataset import PhotoDataset
-    from .model import PhotoNet
-    from .training import predict as probabilities
+    from .pipeline import Pipeline
 
     paths = sorted(path for path in args.photos.iterdir()
                    if path.suffix.lower() in (".jpg", ".jpeg", ".png"))
     if not paths:
         raise ValueError(f"Nessuna foto in {args.photos}")
-    model = PhotoNet.load(args.model).to(_device())
-    rows = probabilities(model, PhotoDataset(paths, size=model.settings["size"])).tolist()
+    rows = Pipeline.load(args.model).to(_device()).predict(paths).tolist()
     with open(args.output, "w", newline="", encoding="utf-8") as target:
         writer = csv.writer(target, lineterminator="\n")
         writer.writerow(("image", *CLASSES))
@@ -194,15 +184,14 @@ def main(argv=None):
     training = argparse.ArgumentParser(add_help=False)
     training.add_argument("--splits", type=Path, default=SPLITS_FILE)
     training.add_argument("--test-fold", type=int, default=0, help="parte usata come test (0-3)")
-    training.add_argument("--batch-size", type=int, default=32)
     training.add_argument("--seed", type=int, default=0)
 
     command = commands.add_parser("train", parents=[common, training],
-                                  help="addestra il classificatore della foto intera")
+                                  help="addestra rilevatore e classificatore")
     command.add_argument("--all", action="store_true", help="usa tutte le foto, senza test")
     command.add_argument("--output", type=Path, help="salva qui il modello, es. models/pesci.pt")
-    command.add_argument("--epochs", type=int, default=4)
-    command.add_argument("--lr", type=float, default=5e-4)
+    command.add_argument("--detector-epochs", type=int, default=6)
+    command.add_argument("--epochs", type=int, default=5, help="epoche del classificatore")
     command.add_argument("--backbone", default="resnet18d", help="nome di una rete timm")
     command.add_argument("--pretrained-file", type=Path, help="pesi ImageNet già scaricati")
     command.add_argument("--no-pretrained", action="store_true", help="parte da pesi casuali")
@@ -210,6 +199,7 @@ def main(argv=None):
 
     command = commands.add_parser("train-passport", parents=[common, training],
                                   help="addestra la rete del 2016 sulle foto passaporto")
+    command.add_argument("--batch-size", type=int, default=32)
     command.add_argument("--epochs", type=int, default=10)
     command.add_argument("--lr", type=float, default=1e-3)
     command.set_defaults(run=train_passport)

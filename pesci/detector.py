@@ -14,6 +14,7 @@ from torch.utils.data import DataLoader, Dataset
 
 from . import transforms
 from .config import POINT_CLASSES
+from .training import fast_bfloat16
 
 STRIDE = 8
 SIZE = (384, 224)
@@ -89,17 +90,6 @@ class FishDetector(nn.Module):
         output = self.head(self.smooth(x)).float()
         return output[:, 0], output[:, 1:]
 
-    def save(self, path):
-        path.parent.mkdir(parents=True, exist_ok=True)
-        torch.save({"settings": self.settings, "weights": self.state_dict()}, path)
-
-    @classmethod
-    def load(cls, path):
-        data = torch.load(path, map_location="cpu", weights_only=True)
-        model = cls(**data["settings"], pretrained=False)
-        model.load_state_dict(data["weights"])
-        return model.eval()
-
 
 def _cell_centres(height, width, device):
     y, x = torch.meshgrid(torch.arange(height, device=device), torch.arange(width, device=device),
@@ -134,9 +124,10 @@ def detection_loss(scores, offsets, points, present):
     return focal + 2 * located.sum() / present.sum().clamp(min=1)
 
 
-def train_detector(model, dataset, epochs=8, batch_size=16, lr=1e-3, log=print, autocast=False):
+def train_detector(model, dataset, epochs=8, batch_size=16, lr=1e-3, log=print):
     """Addestra il rilevatore e restituisce la loss media di ogni epoca."""
     device = next(model.parameters()).device
+    autocast = fast_bfloat16(device)
     loader = DataLoader(dataset, batch_size=batch_size, shuffle=True,
                         drop_last=len(dataset) % batch_size == 1)
     optimizer = torch.optim.AdamW(model.parameters(), lr=lr, weight_decay=0.02)

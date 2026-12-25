@@ -7,7 +7,11 @@ per una competizione Kaggle. Le classi sono ALB, BET, DOL, LAG, NoF (nessun pesc
 
 Ci sono due classificatori:
 
-- **foto intera** (`train`, `predict`): una rete pre-addestrata su ImageNet che riconosce tutte le classi, NoF comprese;
+- **sequenza completa** (`train`, `predict`): classifica foto nuove, NoF comprese, in quattro passi:
+  1. un rilevatore trova il pesce con testa, coda e pinne;
+  2. il pesce viene ritagliato e raddrizzato, con la testa a destra;
+  3. i colori del ritaglio vengono corretti in base alla foto intera;
+  4. una rete pre-addestrata su ImageNet riconosce la specie, mentre NoF dipende dal punteggio del rilevatore;
 - **foto passaporto** (`train-passport`): la rete del 2016, sul pesce ritagliato e raddrizzato con le annotazioni
   manuali. Non può classificare foto nuove, perché mancano le annotazioni.
 
@@ -53,8 +57,10 @@ senza accesso si può indicare un file già scaricato con `--pretrained-file`.
 | `pesci/config.py` | Percorsi ed etichette |
 | `pesci/annotations.py` | Lettura, controllo, unione e campionamento delle annotazioni |
 | `pesci/splits.py` | Divisione delle foto in training e test, per barca |
-| `pesci/transforms.py` | Foto passaporto, specchiature e variazioni casuali |
-| `pesci/dataset.py`, `model.py`, `training.py` | Dataset, rete e addestramento in PyTorch |
+| `pesci/transforms.py` | Foto passaporto, ritagli, correzione dei colori, specchiature e variazioni casuali |
+| `pesci/detector.py` | Rilevatore del pesce |
+| `pesci/pipeline.py` | Sequenza completa, dalla foto alla specie |
+| `pesci/dataset.py`, `model.py`, `training.py` | Dataset, classificatori e addestramento in PyTorch |
 | `annotations/` | Annotazioni; il file di riferimento è `ALL_merged.json` ([dettagli](annotations/README.md)) |
 | `legacy/` | Codice del 2016 non ancora riscritto |
 
@@ -67,6 +73,18 @@ barche in comune, così il test misura cosa succede su una barca mai vista. Si s
 Le barche sono state ricostruite dallo sfondo delle foto (`python -m scripts.build_splits`) e unite a mano:
 sono una stima, non un dato della competizione.
 
+## Risultati
+
+Validazione sulle 4 parti, 3.777 foto, sempre su barche non viste in training:
+
+| | Log loss | Accuratezza |
+|---|---|---|
+| Rete sulla foto intera (versione precedente) | 2,01 | 31,9% |
+| Senza guardare la foto (frequenze delle specie / sempre ALB) | 1,77 | 45,5% |
+| **Sequenza completa** | **1,45** | **53,9%** |
+
+Foto riconosciute per specie: ALB 69%, YFT 63%, NoF 60%, LAG 28%, DOL 23%, OTHER 10%, BET 8%, SHARK 7%.
+
 ## Modelli addestrati
 
 I file in `models/` passano da [Git LFS](https://git-lfs.com): dopo aver clonato il repository serve una volta
@@ -75,3 +93,7 @@ I file in `models/` passano da [Git LFS](https://git-lfs.com): dopo aver clonato
 ## Limiti attuali
 
 - Quasi tutte le LAG vengono da una sola barca: con `--test-fold 1` il modello ne vede solo 4 in training.
+- BET, OTHER e SHARK vengono quasi sempre scambiate per altre specie, soprattutto ALB, anche con ritagli fatti a mano.
+- Su barche mai viste il rilevatore trova il pesce in circa tre foto su quattro, e spesso confonde sopra e sotto.
+- La calibrazione delle probabilità (`CALIBRATION` in `pesci/pipeline.py`) vale per le impostazioni predefinite:
+  se si cambiano rete o epoche va ricalcolata.

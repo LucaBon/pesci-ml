@@ -109,3 +109,12 @@ def test_augment_photo_without_changes_is_the_photo_or_a_mirror(rng):
     for _ in range(10):
         result = transforms.augment_photo(image, rng, 0, 0, 0, 0)
         assert any(np.array_equal(result, mirror) for mirror in mirrors)
+
+
+def test_augment_crop_without_changes_is_the_centre_or_a_mirror(rng):
+    image = rng.integers(0, 256, (30, 60, 3), dtype=np.uint8)
+    centre = image[5:25, 10:50]
+    mirrors = [centre[::y, ::x] for x in (1, -1) for y in (1, -1)]
+    for _ in range(10):
+        result = transforms.augment_crop(image, (40, 20), rng, 0, 1, 0, 0)
+        assert any(np.array_equal(result, mirror) for mirror in mirrors)

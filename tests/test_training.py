@@ -8,8 +8,10 @@ from PIL import Image
 from pesci import annotations, splits
 from pesci.__main__ import main
 from pesci.config import CLASSES
-from pesci.dataset import PassportDataset, PhotoDataset
-from pesci.model import FishNet, PhotoNet
+from pesci.dataset import CropDataset, PassportDataset
+from pesci.detector import fish_points
+from pesci.model import FishNet
+from pesci.pipeline import CALIBRATION, Pipeline, combine
 from pesci.training import class_weights, evaluate, predict, train
 from test_annotations import make
 
@@ -82,20 +84,32 @@ def test_class_weights_favour_rare_classes():
     assert weights[1] == 0
 
 
-def test_photo_dataset(photos):
+@pytest.mark.parametrize("training", (False, True))
+def test_crop_dataset(photos, training):
     folder, items = photos
-    dataset = PhotoDataset([items[0].path(folder)], size=(64, 32), training=True)
+    dataset = CropDataset([items[0].path(folder)], [fish_points(items[0])], size=(64, 32),
+                          training=training)
     image, label = dataset[0]
     assert image.shape == (3, 32, 64) and label == -1
 
 
-def test_saved_model_gives_the_same_scores(tmp_path):
-    model = PhotoNet(size=(64, 64), pretrained=False).eval()
+def test_combine_keeps_probabilities_and_uses_the_detector_for_nof():
+    species = torch.full((2, 8), 1 / 8)
+    result = combine([0.9, 0.01], species, CALIBRATION)
+    nof = CLASSES.index("NoF")
+    assert torch.allclose(result.sum(1), torch.ones(2).double())
+    assert result[0, nof] < 0.05 and result[1, nof] > 0.95
+
+
+def test_saved_pipeline_gives_the_same_probabilities(photos, tmp_path):
+    folder, items = photos
+    model = Pipeline.create("resnet10t", pretrained=False)
     model.save(tmp_path / "m" / "model.pt")
-    loaded = PhotoNet.load(tmp_path / "m" / "model.pt")
-    images = torch.rand(2, 3, 64, 64)
-    assert loaded.settings == model.settings
-    assert torch.equal(model(images), loaded(images))
+    loaded = Pipeline.load(tmp_path / "m" / "model.pt")
+    paths = [item.path(folder) for item in items[:3]]
+    whole = model.predict(paths)
+    assert torch.allclose(whole, loaded.predict(paths, group=2), atol=1e-5)
+    assert loaded.calibration == CALIBRATION
 
 
 def test_commands(photos, capsys):
@@ -107,7 +121,8 @@ def test_commands(photos, capsys):
     assert main(["sample", *options, "0.5", str(folder / "half.json")]) == 0
     assert len(annotations.load(folder / "half.json")) == 16
     assert main(["train-passport", *options, *split, "--epochs", "1"]) == 0
-    assert main(["train", *options, *split, "--epochs", "1", "--no-pretrained",
+    assert main(["train", *options, *split, "--epochs", "1", "--detector-epochs", "1",
+                 "--backbone", "resnet10t", "--no-pretrained",
                  "--output", model]) == 0
     assert capsys.readouterr().out.count("Matrice di confusione") == 2
 

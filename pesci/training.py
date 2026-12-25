@@ -8,6 +8,13 @@ from torch.utils.data import DataLoader
 from .config import CLASSES
 
 
+def fast_bfloat16(device):
+    """Vero se il dispositivo calcola in bfloat16 più in fretta che in float32."""
+    if device.type == "cuda":
+        return torch.cuda.is_bf16_supported()
+    return getattr(torch.cpu, "_is_avx512_bf16_supported", lambda: False)()
+
+
 @torch.no_grad()
 def predict(model, dataset, batch_size=64):
     """Probabilità delle classi, una riga per elemento del dataset."""
@@ -50,12 +57,15 @@ def train(model, dataset, epochs=10, batch_size=32, lr=1e-3, weight_decay=1e-4,
     criterion = nn.CrossEntropyLoss(weight=weights, label_smoothing=label_smoothing).to(device)
     optimizer = torch.optim.AdamW(model.parameters(), lr=lr, weight_decay=weight_decay)
     schedule = torch.optim.lr_scheduler.OneCycleLR(optimizer, lr, total_steps=epochs * len(loader))
+    autocast = fast_bfloat16(device)
     history = []
     for epoch in range(1, epochs + 1):
         model.train()
         total, seen = 0.0, 0
         for images, labels in loader:
-            loss = criterion(model(images.to(device)), labels.to(device))
+            with torch.autocast(device.type, torch.bfloat16, enabled=autocast):
+                scores = model(images.to(device))
+            loss = criterion(scores.float(), labels.to(device))
             optimizer.zero_grad()
             loss.backward()
             optimizer.step()

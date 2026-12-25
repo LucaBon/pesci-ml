@@ -155,19 +155,34 @@ def normalize_colors(image, reference=None):
     return np.clip((image - mean) / deviation * 60 + 118, 0, 255).astype(np.uint8)
 
 
-def fish_crop(image, points, size=(272, 136)):
+def fish_crop(image, points, size=(272, 136), length=1.2):
     """Pesce orizzontale, testa a destra e pinna superiore in alto, senza deformazioni.
 
     points contiene testa, coda, pinna superiore e pinna inferiore (4 x 2, in pixel).
-    La finestra è lunga 1,2 volte la distanza tra testa e coda.
+    La finestra è lunga length volte la distanza tra testa e coda.
     """
     head, tail, up, low = np.asarray(points, dtype=float)
-    length = np.linalg.norm(head - tail)
-    if length == 0:
+    distance = np.linalg.norm(head - tail)
+    if distance == 0:
         raise ValueError("Testa e coda coincidono")
-    right = (head - tail) / length
+    right = (head - tail) / distance
     down = np.array([-right[1], right[0]])
     if (low - up) @ down < 0:
         down = -down
-    matrix = np.column_stack((right, down)) * 1.2 * length / size[0]
+    matrix = np.column_stack((right, down)) * length * distance / size[0]
     return _apply_view(image, matrix, (head + tail) / 2 - matrix @ np.array(size) / 2, size)
+
+
+def augment_crop(image, size, rng, max_degrees=12.0, max_zoom=1.25, max_translation=0.1,
+                 max_color=0.3):
+    """Ritaglio casuale di dimensione size da un ritaglio più largo, per il training.
+
+    Imita gli errori del rilevatore: ritagli storti, spostati e, metà delle volte, capovolti.
+    """
+    centre = np.array(image.shape[1::-1]) / 2
+    angle, zoom = math.radians(rng.uniform(-max_degrees, max_degrees)), rng.uniform(1 / max_zoom, max_zoom)
+    matrix = zoom * np.array([[math.cos(angle), math.sin(angle)], [-math.sin(angle), math.cos(angle)]])
+    matrix = matrix @ np.diag((-1 if rng.random() < 0.1 else 1, rng.choice((-1, 1))))
+    centre = centre + rng.uniform(-max_translation, max_translation, size=2) * size
+    offset = centre - matrix @ np.array(size) / 2
+    return scale_colors(_apply_view(image, matrix, offset, tuple(size)), max_color, rng)

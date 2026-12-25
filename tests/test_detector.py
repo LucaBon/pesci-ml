@@ -81,7 +81,3 @@ def test_detector_finds_a_simple_fish(tmp_path):
     assert scores[fish].min() > scores[~fish].max()
     errors = [np.linalg.norm(a[:2].mean(0) - b[:2].mean(0)) for a, b in zip(found, points) if b is not None]
     assert np.median(errors) < 15
-
-    model.save(tmp_path / "m" / "d.pt")
-    again = detect(FishDetector.load(tmp_path / "m" / "d.pt"), FishDataset(paths, size=(128, 64)))
-    assert np.allclose(again[0], scores, atol=1e-5)

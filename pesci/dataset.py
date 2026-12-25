@@ -1,4 +1,4 @@
-"""Dataset PyTorch delle foto passaporto e delle foto intere."""
+"""Dataset PyTorch dei pesci ritagliati e raddrizzati."""
 import numpy as np
 import torch
 from PIL import Image
@@ -42,15 +42,22 @@ class PassportDataset(Dataset):
         return tensor, item.label
 
 
-class PhotoDataset(Dataset):
-    """Foto intere ridimensionate a size = (larghezza, altezza).
+def normalized_crop(path, points, size, length=1.2):
+    """Ritaglio raddrizzato del pesce, con i colori corretti in base alla foto intera."""
+    image = read_image(path)
+    return transforms.normalize_colors(
+        transforms.fish_crop(image, points, size, length), image[::8, ::8])
 
-    labels può mancare, per le foto da classificare: in quel caso l'etichetta è -1.
-    Le foto ridimensionate restano in memoria: circa 1 GB per 3.777 foto a 384 x 224.
+
+class CropDataset(Dataset):
+    """Pesci ritagliati e raddrizzati a partire dai 4 punti; senza labels l'etichetta è -1.
+
+    In training si tiene in memoria un ritaglio 1,5 volte più largo, da cui ogni volta se ne
+    estrae uno casuale: circa 850 MB per 3.300 pesci.
     """
 
-    def __init__(self, paths, labels=None, size=(384, 224), training=False, seed=0):
-        self.paths = list(paths)
+    def __init__(self, paths, points, labels=None, size=(272, 136), training=False, seed=0):
+        self.paths, self.points = list(paths), list(points)
         self.labels = [-1] * len(self.paths) if labels is None else list(labels)
         self.size = tuple(size)
         self.training = training
@@ -62,11 +69,11 @@ class PhotoDataset(Dataset):
 
     def __getitem__(self, index):
         if index not in self._cache:
-            with Image.open(self.paths[index]) as image:
-                image.draft("RGB", (2 * self.size[0], 2 * self.size[1]))  # JPEG più veloci
-                self._cache[index] = np.asarray(
-                    image.convert("RGB").resize(self.size, Image.Resampling.BILINEAR))
+            scale = 1.5 if self.training else 1
+            self._cache[index] = normalized_crop(
+                self.paths[index], self.points[index],
+                tuple(int(side * scale) for side in self.size), 1.2 * scale)
         image = self._cache[index]
         if self.training:
-            image = transforms.augment_photo(image, self.rng)
+            image = transforms.augment_crop(image, self.size, self.rng)
         return torch.from_numpy(image.copy()).permute(2, 0, 1).float() / 255, self.labels[index]

@@ -1,4 +1,4 @@
-"""Classificatori in PyTorch: foto intera (PhotoNet) e foto passaporto (FishNet)."""
+"""Classificatori in PyTorch: pesce ritagliato (CropNet) e rete del 2016 (FishNet)."""
 import timm
 import torch
 from torch import nn
@@ -30,14 +30,14 @@ class FishNet(nn.Module):
         return self.classifier(self.features(images))
 
 
-class PhotoNet(nn.Module):
-    """Classificatore della foto intera, con una rete timm pre-addestrata su ImageNet.
+class CropNet(nn.Module):
+    """Classificatore del pesce ritagliato, con una rete timm pre-addestrata su ImageNet.
 
     Riceve immagini in [0, 1]; la normalizzazione è parte del modello.
     pretrained_file permette di usare pesi già scaricati, dove Hugging Face non è raggiungibile.
     """
 
-    def __init__(self, backbone="resnet18d", size=(384, 224), pretrained=True,
+    def __init__(self, backbone="resnet18d", size=(272, 136), pretrained=True,
                  pretrained_file=None):
         super().__init__()
         self.settings = {"backbone": backbone, "size": tuple(size)}
@@ -50,17 +50,3 @@ class PhotoNet(nn.Module):
 
     def forward(self, images):
         return self.net((images - self.mean) / self.std)
-
-    def save(self, path):
-        path.parent.mkdir(parents=True, exist_ok=True)
-        torch.save({"settings": self.settings, "classes": list(CLASSES),
-                    "weights": self.net.state_dict()}, path)
-
-    @classmethod
-    def load(cls, path):
-        data = torch.load(path, map_location="cpu", weights_only=True)
-        if data["classes"] != list(CLASSES):
-            raise ValueError(f"{path}: il modello usa classi diverse da quelle attuali")
-        model = cls(**data["settings"], pretrained=False)
-        model.net.load_state_dict(data["weights"])
-        return model.eval()
