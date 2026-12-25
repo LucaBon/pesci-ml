@@ -8,7 +8,7 @@ from collections import Counter, defaultdict
 from dataclasses import dataclass, replace
 from pathlib import Path
 
-from .config import LABELS, POINT_CLASSES, RECT_CLASSES
+from .config import LABELS, POINT_CLASSES, RECT_CLASSES, UNKNOWN
 
 
 @dataclass(frozen=True)
@@ -50,6 +50,7 @@ class ImageAnnotation:
     filename: str
     shapes: tuple
     fish_species: str | None = None  # specie di questo pesce, se diversa dalla cartella
+    uncertain: bool = False  # forse non è un pesce: il rilevatore ignora quella zona
 
     @property
     def key(self):
@@ -58,8 +59,13 @@ class ImageAnnotation:
 
     @property
     def label(self):
-        """Etichetta del pesce, che può essere diversa da quella della foto."""
-        return LABELS[self.fish_species or self.species]
+        """Etichetta del pesce, che può essere diversa da quella della foto; None se ignota."""
+        return LABELS.get(self.fish_species or self.species)
+
+    @property
+    def classifiable(self):
+        """Vero se si può usare per insegnare le specie."""
+        return self.label is not None and not self.uncertain
 
     def path(self, images_dir):
         return Path(images_dir) / self.species / self.filename
@@ -90,10 +96,11 @@ def parse_image(raw):
     if len(parts) < 2 or parts[-2] not in LABELS:
         raise ValueError(f"Specie non riconosciuta nel percorso: {raw['filename']!r}")
     fish_species = raw.get("species")
-    if fish_species is not None and fish_species not in LABELS:
+    if fish_species is not None and fish_species not in (*LABELS, UNKNOWN):
         raise ValueError(f"Specie del pesce non riconosciuta: {fish_species!r}")
     return ImageAnnotation(parts[-2], parts[-1],
-                           tuple(_parse_shape(shape) for shape in raw["annotations"]), fish_species)
+                           tuple(_parse_shape(shape) for shape in raw["annotations"]), fish_species,
+                           bool(raw.get("uncertain", False)))
 
 
 def load(path):
@@ -109,6 +116,7 @@ def save(items, path):
 
     data = [{"class": "image", "filename": item.key,
              **({"species": item.fish_species} if item.fish_species else {}),
+             **({"uncertain": True} if item.uncertain else {}),
              "annotations": [shape_dict(shape) for shape in item.shapes]} for item in items]
     with open(path, "w", encoding="utf-8") as target:
         json.dump(data, target, indent=4)

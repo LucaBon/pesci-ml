@@ -5,7 +5,7 @@ import pytest
 
 from pesci import annotations
 from pesci.annotations import ImageAnnotation, Point, Rect
-from pesci.config import ANNOTATIONS_FILE, LABELS, ROOT
+from pesci.config import ANNOTATIONS_FILE, LABELS, ROOT, UNKNOWN
 
 
 def make(species="ALB", filename="img_1.jpg", **changes):
@@ -43,7 +43,7 @@ def test_definitive_file_has_no_problems():
 def test_merged_file_is_the_merge_of_the_definitive_one():
     items = annotations.load(DEFINITIVE)
     merged, discarded = annotations.merge(items)
-    assert annotations.load(ANNOTATIONS_FILE) == merged
+    assert annotations.load(ROOT / "annotations" / "ALL_merged.json") == merged
     assert (len(items), len(merged), len(discarded)) == (3519, 3311, 208)
     assert {i.key for i in items} == {i.key for i in merged}
     assert [i.key for i in merged if annotations.problems(i)] == []
@@ -57,6 +57,26 @@ def test_a_fish_can_have_its_own_species(tmp_path):
     assert annotations.load(tmp_path / "a.json") == [item]
     assert (item.key, item.label) == ("OTHER/img_1.jpg", LABELS["ALB"])
     assert annotations.problems(item) == []
+
+
+def test_unknown_or_uncertain_fish_do_not_teach_species(tmp_path):
+    unknown = replace(make(), fish_species=UNKNOWN)
+    uncertain = replace(make(), uncertain=True)
+    annotations.save([unknown, uncertain], tmp_path / "a.json")
+    assert annotations.load(tmp_path / "a.json") == [unknown, uncertain]
+    assert unknown.label is None and uncertain.label == LABELS["ALB"]
+    assert [i.classifiable for i in (make(), unknown, uncertain)] == [True, False, False]
+
+
+def test_reviewed_file():
+    items = annotations.load(ANNOTATIONS_FILE)
+    assert [i.key for i in items if annotations.problems(i)] == []
+    # Nessun pesce è annotato due volte.
+    by_photo = {}
+    for item in items:
+        by_photo.setdefault(item.key, []).append(item.get("fish"))
+    assert [key for key, found in by_photo.items()
+            if any(a.iou(b) > 0.8 for n, a in enumerate(found) for b in found[:n])] == []
 
 
 def test_iou():

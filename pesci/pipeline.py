@@ -40,15 +40,12 @@ class Pipeline(nn.Module):
         options = {"pretrained": pretrained, "pretrained_file": pretrained_file}
         return cls(FishDetector(backbone, **options), CropNet(backbone, **options))
 
-    def fit(self, photos, items, images_dir, detector_epochs=6, epochs=5, seed=0, log=print,
-            uncertain=()):
-        """Addestra i due modelli sulle foto indicate; items sono le annotazioni di tutte le foto.
-
-        uncertain sono i possibili pesci che il rilevatore deve ignorare.
-        """
+    def fit(self, photos, items, images_dir, detector_epochs=6, epochs=5, seed=0, log=print):
+        """Addestra i due modelli sulle foto indicate; items sono le annotazioni di tutte le foto."""
         keys = {photo.key for photo in photos}
         items = [item for item in items if item.key in keys]
-        points, doubts = _by_photo(items), _by_photo(uncertain)
+        points = _by_photo(item for item in items if not item.uncertain)
+        doubts = _by_photo(item for item in items if item.uncertain)
         # Una foto con un pesce non annotato insegnerebbe al rilevatore che lì non c'è nulla.
         usable = [p for p in photos if p.label == NOF or p.key in points]
         train_detector(self.detector, FishDataset(
@@ -56,6 +53,7 @@ class Pipeline(nn.Module):
             self.detector.settings["size"], training=True, seed=seed,
             uncertain=[doubts.get(p.key) for p in usable]), epochs=detector_epochs, log=log)
 
+        items = [item for item in items if item.classifiable]
         labels = [item.label for item in items]
         crops = CropDataset([item.path(images_dir) for item in items], map(fish_points, items),
                             labels, self.classifier.settings["size"], training=True, seed=seed)

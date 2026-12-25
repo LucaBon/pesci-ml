@@ -39,7 +39,7 @@ export PESCI_IMAGES_DIR=/percorso/train
 
 ```bash
 python -m pesci check                        # controlla le annotazioni (e le foto, se ci sono)
-python -m pesci merge uniche.json            # tiene una sola annotazione per pesce
+python -m pesci merge --annotations tutte.json uniche.json   # una sola annotazione per pesce
 python -m pesci show ALB/img_00003.jpg       # mostra annotazioni e foto passaporto
 python -m pesci sample 0.1 piccolo.json      # estrae il 10% di ogni specie
 python -m pesci train --test-fold 0          # addestra e valuta sulle barche della parte 0
@@ -61,7 +61,7 @@ senza accesso si può indicare un file già scaricato con `--pretrained-file`.
 | `pesci/detector.py` | Rilevatore del pesce |
 | `pesci/pipeline.py` | Sequenza completa, dalla foto alla specie |
 | `pesci/dataset.py`, `model.py`, `training.py` | Dataset, classificatori e addestramento in PyTorch |
-| `annotations/` | Annotazioni; il file di riferimento è `ALL_merged.json` ([dettagli](annotations/README.md)) |
+| `annotations/` | Annotazioni; il file di riferimento è `ALL_reviewed.json` ([dettagli](annotations/README.md)) |
 | `legacy/` | Codice del 2016 non ancora riscritto |
 
 ## Divisione training/test

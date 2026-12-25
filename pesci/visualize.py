@@ -3,6 +3,7 @@ import matplotlib.pyplot as plt
 from matplotlib.patches import Rectangle
 
 from .annotations import Rect
+from .config import POINT_CLASSES
 from .dataset import read_image
 from .transforms import passport
 
@@ -23,8 +24,11 @@ def figure(item, images_dir):
             left.scatter(shape.x, shape.y, color=color, marker=marker, label=shape.name)
     left.legend()
     left.set_title(item.key)
-    right.imshow(passport(image, item))
-    right.set_title("Foto passaporto")
+    if set(POINT_CLASSES) <= {shape.name for shape in item.shapes}:
+        right.imshow(passport(image, item))
+        right.set_title("Foto passaporto")
+    else:
+        right.set_title("Senza foto passaporto: pinne non annotate")
     return fig
 
 

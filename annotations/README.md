@@ -1,6 +1,13 @@
 # Annotazioni
 
-Il file usato dal progetto è `ALL_merged.json`: 3.311 pesci in 3.306 foto. Si rigenera con
+Il file usato dal progetto è `ALL_reviewed.json`: la revisione di `ALL_merged.json`, con i riquadri `fish` stretti
+attorno al pesce, gli orientamenti sbagliati corretti e la specie del singolo pesce quando non è quella della cartella.
+La revisione è in corso: **mancano ancora i pesci non annotati**. Oltre ai campi originali una voce può avere:
+
+- `"species"`: la specie di quel pesce, oppure `"UNKNOWN"` se non si distingue (serve solo al rilevatore);
+- `"uncertain": true`: forse non è un pesce utilizzabile; il rilevatore ignora quella zona e il classificatore la salta.
+
+`ALL_merged.json` contiene le annotazioni originali, una per pesce: 3.311 pesci in 3.306 foto. Si rigenera con
 
 ```bash
 python -m pesci merge --annotations annotations/ALL_clean_definitive.json annotations/ALL_merged.json

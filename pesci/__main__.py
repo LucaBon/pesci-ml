@@ -127,7 +127,9 @@ def train_passport(args):
         raise FileNotFoundError(f"Cartella delle foto non trovata: {args.images}")
     torch.manual_seed(args.seed)
     training, test = splits.split(
-        annotations.load(args.annotations), splits.load(args.splits), args.test_fold)
+        [item for item in annotations.load(args.annotations)
+         if item.classifiable and {"up_fin", "low_fin"} <= {shape.name for shape in item.shapes}],
+        splits.load(args.splits), args.test_fold)
     print(f"Training: {len(training)} pesci, test: {len(test)}")
     model = FishNet().to(_device())
     fit(model, PassportDataset(training, args.images, training=True, seed=args.seed),
