@@ -62,6 +62,7 @@ senza accesso si può indicare un file già scaricato con `--pretrained-file`.
 | `pesci/pipeline.py` | Sequenza completa, dalla foto alla specie |
 | `pesci/dataset.py`, `model.py`, `training.py` | Dataset, classificatori e addestramento in PyTorch |
 | `annotations/` | Annotazioni; il file di riferimento è `ALL_reviewed.json` ([dettagli](annotations/README.md)) |
+| `confronto/` | Risultati con annotazioni vecchie e nuove ([tabelle](confronto/README.md)) |
 | `legacy/` | Codice del 2016 non ancora riscritto |
 
 ## Divisione training/test
@@ -88,7 +89,8 @@ Foto riconosciute per specie: ALB 69%, YFT 63%, NoF 60%, LAG 28%, DOL 23%, OTHER
 ## Modelli addestrati
 
 I file in `models/` passano da [Git LFS](https://git-lfs.com): dopo aver clonato il repository serve una volta
-`git lfs install`. Le foto non vanno caricate: alcune portano la scritta "Not to be distributed without permission".
+`git lfs install`. `migliore_fold0.pt` … `migliore_fold3.pt` sono i modelli migliori finora (log loss 1,40, accuratezza 56,0%,
+[dettagli](confronto/README.md)); per scaricare solo quelli: `git lfs pull --include "models/migliore_*"`. Le foto non vanno caricate: alcune portano la scritta "Not to be distributed without permission".
 
 ## Limiti attuali
 
