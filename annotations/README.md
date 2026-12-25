@@ -15,8 +15,12 @@ python -m pesci merge --annotations annotations/ALL_clean_definitive.json annota
 Gli altri file sono versioni precedenti (`ALL.json`, `ALL_clean.json`), le annotazioni dei singoli
 autori (`sparse annotations/`) e gli elenchi di errori del 2016 (`badlists/`).
 
-## Da rivedere guardando le foto
+La scelta è stata controllata sulle foto: le 5 foto contengono davvero due pesci, mentre nelle 18
+elencate sotto le due annotazioni riguardano lo stesso pesce.
 
-- **Pinna superiore e inferiore scambiate** tra i due annotatori, quindi una delle due versioni è sbagliata:
+## Da rivedere
+
+- **Pinna superiore e inferiore scambiate** tra i due annotatori. Entrambi indicano le stesse due pinne,
+  ma serve qualcuno che conosca i tonni per dire quale sia la dorsale:
   YFT/img_02165.jpg, YFT/img_02262.jpg, YFT/img_02365.jpg, YFT/img_02457.jpg, YFT/img_02652.jpg, YFT/img_02905.jpg, YFT/img_02918.jpg, YFT/img_02919.jpg, YFT/img_02976.jpg, YFT/img_02986.jpg, YFT/img_03101.jpg, YFT/img_03253.jpg, YFT/img_03396.jpg, YFT/img_03607.jpg, YFT/img_03675.jpg, YFT/img_03787.jpg, YFT/img_03911.jpg, YFT/img_04364.jpg.
 - **Manca il riquadro `non_fish`** in YFT/img_03313.jpg: entrambi quelli esistenti coprivano l'altro pesce.
