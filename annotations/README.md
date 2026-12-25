@@ -8,10 +8,12 @@ Contiene 5.046 pesci in 3.342 foto. Rispetto all'originale:
 - 1.740 pesci aggiunti, di cui 433 dubbi: molte foto ne contenevano diversi ma ne era annotato uno solo;
 - 5 annotazioni che non erano sul pesce tolte e 18 spostate su quello giusto;
 - 83 pesci con pinna superiore e inferiore scambiate, 12 con testa e coda scambiate;
-- 14 specie corrette e 18 segnate come ignote.
+- 14 specie corrette.
 
 I pesci aggiunti hanno solo riquadro, testa e coda, senza pinne. La revisione è stata fatta guardando le foto, non da un
-biologo: per i pesci aggiunti la specie è una stima e, se non era chiara, vale `UNKNOWN`. Può mancare ancora qualche
+biologo: per i pesci aggiunti la specie è una stima.
+Se non era chiara, nelle cartelle ALB, YFT e BET vale quella della cartella (577 pesci); nelle altre vale `UNKNOWN`, perché
+lì accanto al pesce principale ci sono spesso tonni. Il classificatore va meglio così che scartando quei 577 pesci. Può mancare ancora qualche
 pesce piccolo o molto coperto. I pesci visti in foto della cartella NoF sono segnati come dubbi.
 
 Oltre ai campi originali una voce può avere:

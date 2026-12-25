@@ -46625,7 +46625,6 @@
     {
         "class": "image",
         "filename": "ALB/img_05842.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -71449,7 +71448,6 @@
     {
         "class": "image",
         "filename": "ALB/img_00097.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -74258,7 +74256,6 @@
     {
         "class": "image",
         "filename": "ALB/img_00381.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -78997,7 +78994,6 @@
     {
         "class": "image",
         "filename": "ALB/img_00897.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -84381,7 +84377,6 @@
     {
         "class": "image",
         "filename": "ALB/img_01374.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -147617,7 +147612,6 @@
     {
         "class": "image",
         "filename": "ALB/img_07449.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -152206,7 +152200,6 @@
     {
         "class": "image",
         "filename": "ALB/img_01086.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -152259,7 +152252,6 @@
     {
         "class": "image",
         "filename": "ALB/img_01330.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -152396,7 +152388,6 @@
     {
         "class": "image",
         "filename": "YFT/img_00806.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -152423,7 +152414,6 @@
     {
         "class": "image",
         "filename": "YFT/img_04911.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -152450,7 +152440,6 @@
     {
         "class": "image",
         "filename": "YFT/img_04467.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -152477,7 +152466,6 @@
     {
         "class": "image",
         "filename": "YFT/img_06146.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -152504,7 +152492,6 @@
     {
         "class": "image",
         "filename": "YFT/img_07853.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -152531,7 +152518,6 @@
     {
         "class": "image",
         "filename": "YFT/img_03065.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -152558,7 +152544,6 @@
     {
         "class": "image",
         "filename": "YFT/img_03253.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -152585,7 +152570,6 @@
     {
         "class": "image",
         "filename": "YFT/img_02721.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -152612,7 +152596,6 @@
     {
         "class": "image",
         "filename": "YFT/img_06687.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -152717,7 +152700,6 @@
     {
         "class": "image",
         "filename": "YFT/img_04046.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -152744,7 +152726,6 @@
     {
         "class": "image",
         "filename": "YFT/img_01817.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -152771,7 +152752,6 @@
     {
         "class": "image",
         "filename": "YFT/img_04420.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -152798,7 +152778,6 @@
     {
         "class": "image",
         "filename": "YFT/img_04046.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -152825,7 +152804,6 @@
     {
         "class": "image",
         "filename": "YFT/img_01817.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -152852,7 +152830,6 @@
     {
         "class": "image",
         "filename": "YFT/img_04420.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -153830,7 +153807,6 @@
     {
         "class": "image",
         "filename": "ALB/img_06668.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -153857,7 +153833,6 @@
     {
         "class": "image",
         "filename": "ALB/img_07858.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -153884,7 +153859,6 @@
     {
         "class": "image",
         "filename": "ALB/img_03747.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -153911,7 +153885,6 @@
     {
         "class": "image",
         "filename": "ALB/img_06445.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -153938,7 +153911,6 @@
     {
         "class": "image",
         "filename": "ALB/img_02880.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -153965,7 +153937,6 @@
     {
         "class": "image",
         "filename": "ALB/img_03108.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -153992,7 +153963,6 @@
     {
         "class": "image",
         "filename": "ALB/img_05559.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -154019,7 +153989,6 @@
     {
         "class": "image",
         "filename": "ALB/img_07879.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -154046,7 +154015,6 @@
     {
         "class": "image",
         "filename": "ALB/img_02404.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -154073,7 +154041,6 @@
     {
         "class": "image",
         "filename": "ALB/img_02134.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -154100,7 +154067,6 @@
     {
         "class": "image",
         "filename": "ALB/img_03304.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -154127,7 +154093,6 @@
     {
         "class": "image",
         "filename": "YFT/img_04526.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -154154,7 +154119,6 @@
     {
         "class": "image",
         "filename": "YFT/img_07466.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -154181,7 +154145,6 @@
     {
         "class": "image",
         "filename": "YFT/img_03543.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -154208,7 +154171,6 @@
     {
         "class": "image",
         "filename": "YFT/img_07072.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -154235,7 +154197,6 @@
     {
         "class": "image",
         "filename": "YFT/img_04952.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -154262,7 +154223,6 @@
     {
         "class": "image",
         "filename": "YFT/img_05282.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -154289,7 +154249,6 @@
     {
         "class": "image",
         "filename": "YFT/img_00916.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -154316,7 +154275,6 @@
     {
         "class": "image",
         "filename": "YFT/img_06336.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -154343,7 +154301,6 @@
     {
         "class": "image",
         "filename": "YFT/img_06897.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -154370,7 +154327,6 @@
     {
         "class": "image",
         "filename": "YFT/img_07613.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -154397,7 +154353,6 @@
     {
         "class": "image",
         "filename": "YFT/img_01972.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -154424,7 +154379,6 @@
     {
         "class": "image",
         "filename": "YFT/img_04526.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -154451,7 +154405,6 @@
     {
         "class": "image",
         "filename": "YFT/img_07466.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -154478,7 +154431,6 @@
     {
         "class": "image",
         "filename": "YFT/img_03543.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -154505,7 +154457,6 @@
     {
         "class": "image",
         "filename": "YFT/img_07072.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -154532,7 +154483,6 @@
     {
         "class": "image",
         "filename": "YFT/img_04952.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -154559,7 +154509,6 @@
     {
         "class": "image",
         "filename": "YFT/img_05282.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -154586,7 +154535,6 @@
     {
         "class": "image",
         "filename": "YFT/img_00916.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -154613,7 +154561,6 @@
     {
         "class": "image",
         "filename": "YFT/img_06336.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -154640,7 +154587,6 @@
     {
         "class": "image",
         "filename": "YFT/img_06897.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -154667,7 +154613,6 @@
     {
         "class": "image",
         "filename": "YFT/img_07613.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -154694,7 +154639,6 @@
     {
         "class": "image",
         "filename": "YFT/img_01972.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -155029,7 +154973,6 @@
     {
         "class": "image",
         "filename": "YFT/img_06980.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -155056,7 +154999,6 @@
     {
         "class": "image",
         "filename": "YFT/img_06988.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -155083,7 +155025,6 @@
     {
         "class": "image",
         "filename": "YFT/img_04224.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -155110,7 +155051,6 @@
     {
         "class": "image",
         "filename": "YFT/img_01691.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -155137,7 +155077,6 @@
     {
         "class": "image",
         "filename": "YFT/img_07541.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -155164,7 +155103,6 @@
     {
         "class": "image",
         "filename": "YFT/img_06980.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -155191,7 +155129,6 @@
     {
         "class": "image",
         "filename": "YFT/img_06988.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -155218,7 +155155,6 @@
     {
         "class": "image",
         "filename": "YFT/img_04224.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -155245,7 +155181,6 @@
     {
         "class": "image",
         "filename": "YFT/img_01691.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -155272,7 +155207,6 @@
     {
         "class": "image",
         "filename": "YFT/img_07541.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -155439,7 +155373,6 @@
     {
         "class": "image",
         "filename": "YFT/img_02457.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -155466,7 +155399,6 @@
     {
         "class": "image",
         "filename": "YFT/img_07854.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -155493,7 +155425,6 @@
     {
         "class": "image",
         "filename": "YFT/img_04688.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -155520,7 +155451,6 @@
     {
         "class": "image",
         "filename": "YFT/img_05329.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -155547,7 +155477,6 @@
     {
         "class": "image",
         "filename": "YFT/img_05495.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -155574,7 +155503,6 @@
     {
         "class": "image",
         "filename": "YFT/img_04087.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -155601,7 +155529,6 @@
     {
         "class": "image",
         "filename": "YFT/img_07577.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -155628,7 +155555,6 @@
     {
         "class": "image",
         "filename": "YFT/img_01415.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -155655,7 +155581,6 @@
     {
         "class": "image",
         "filename": "YFT/img_01675.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -155682,7 +155607,6 @@
     {
         "class": "image",
         "filename": "YFT/img_05655.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -155709,7 +155633,6 @@
     {
         "class": "image",
         "filename": "YFT/img_07226.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -155736,7 +155659,6 @@
     {
         "class": "image",
         "filename": "YFT/img_00287.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -155763,7 +155685,6 @@
     {
         "class": "image",
         "filename": "YFT/img_03590.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -155790,7 +155711,6 @@
     {
         "class": "image",
         "filename": "YFT/img_06509.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -155817,7 +155737,6 @@
     {
         "class": "image",
         "filename": "YFT/img_05765.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -155844,7 +155763,6 @@
     {
         "class": "image",
         "filename": "YFT/img_00222.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -155871,7 +155789,6 @@
     {
         "class": "image",
         "filename": "YFT/img_01886.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -155898,7 +155815,6 @@
     {
         "class": "image",
         "filename": "YFT/img_01368.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -155925,7 +155841,6 @@
     {
         "class": "image",
         "filename": "YFT/img_00440.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -155952,7 +155867,6 @@
     {
         "class": "image",
         "filename": "YFT/img_05477.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -155979,7 +155893,6 @@
     {
         "class": "image",
         "filename": "YFT/img_04668.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -156006,7 +155919,6 @@
     {
         "class": "image",
         "filename": "YFT/img_05128.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -156033,7 +155945,6 @@
     {
         "class": "image",
         "filename": "YFT/img_07517.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -156116,7 +156027,6 @@
     {
         "class": "image",
         "filename": "ALB/img_02276.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -156143,7 +156053,6 @@
     {
         "class": "image",
         "filename": "ALB/img_04780.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -156170,7 +156079,6 @@
     {
         "class": "image",
         "filename": "ALB/img_01152.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -156197,7 +156105,6 @@
     {
         "class": "image",
         "filename": "ALB/img_03431.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -156980,7 +156887,6 @@
     {
         "class": "image",
         "filename": "YFT/img_00023.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -157007,7 +156913,6 @@
     {
         "class": "image",
         "filename": "YFT/img_02633.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -157034,7 +156939,6 @@
     {
         "class": "image",
         "filename": "YFT/img_06406.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -157061,7 +156965,6 @@
     {
         "class": "image",
         "filename": "YFT/img_00286.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -157088,7 +156991,6 @@
     {
         "class": "image",
         "filename": "YFT/img_01573.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -157115,7 +157017,6 @@
     {
         "class": "image",
         "filename": "ALB/img_03713.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -157142,7 +157043,6 @@
     {
         "class": "image",
         "filename": "ALB/img_02801.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -157169,7 +157069,6 @@
     {
         "class": "image",
         "filename": "ALB/img_04354.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -157222,7 +157121,6 @@
     {
         "class": "image",
         "filename": "ALB/img_05106.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -157249,7 +157147,6 @@
     {
         "class": "image",
         "filename": "ALB/img_02346.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -157276,7 +157173,6 @@
     {
         "class": "image",
         "filename": "ALB/img_04729.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -157303,7 +157199,6 @@
     {
         "class": "image",
         "filename": "ALB/img_04040.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -157330,7 +157225,6 @@
     {
         "class": "image",
         "filename": "ALB/img_06260.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -157357,7 +157251,6 @@
     {
         "class": "image",
         "filename": "ALB/img_03644.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -157384,7 +157277,6 @@
     {
         "class": "image",
         "filename": "ALB/img_06645.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -157411,7 +157303,6 @@
     {
         "class": "image",
         "filename": "ALB/img_06915.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -157438,7 +157329,6 @@
     {
         "class": "image",
         "filename": "ALB/img_05103.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -157465,7 +157355,6 @@
     {
         "class": "image",
         "filename": "ALB/img_05827.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -157492,7 +157381,6 @@
     {
         "class": "image",
         "filename": "ALB/img_00831.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -157519,7 +157407,6 @@
     {
         "class": "image",
         "filename": "ALB/img_01072.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -157546,7 +157433,6 @@
     {
         "class": "image",
         "filename": "ALB/img_01883.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -157573,7 +157459,6 @@
     {
         "class": "image",
         "filename": "ALB/img_04524.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -157600,7 +157485,6 @@
     {
         "class": "image",
         "filename": "ALB/img_07904.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -157653,7 +157537,6 @@
     {
         "class": "image",
         "filename": "ALB/img_01354.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -157706,7 +157589,6 @@
     {
         "class": "image",
         "filename": "ALB/img_06735.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -158283,7 +158165,6 @@
     {
         "class": "image",
         "filename": "ALB/img_01300.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -158310,7 +158191,6 @@
     {
         "class": "image",
         "filename": "ALB/img_00351.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -158337,7 +158217,6 @@
     {
         "class": "image",
         "filename": "ALB/img_03429.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -158364,7 +158243,6 @@
     {
         "class": "image",
         "filename": "ALB/img_04163.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -158391,7 +158269,6 @@
     {
         "class": "image",
         "filename": "ALB/img_07210.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -158418,7 +158295,6 @@
     {
         "class": "image",
         "filename": "ALB/img_00344.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -158445,7 +158321,6 @@
     {
         "class": "image",
         "filename": "ALB/img_05363.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -158472,7 +158347,6 @@
     {
         "class": "image",
         "filename": "ALB/img_02491.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -158499,7 +158373,6 @@
     {
         "class": "image",
         "filename": "ALB/img_07437.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -158526,7 +158399,6 @@
     {
         "class": "image",
         "filename": "ALB/img_00344.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -158553,7 +158425,6 @@
     {
         "class": "image",
         "filename": "ALB/img_05363.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -158580,7 +158451,6 @@
     {
         "class": "image",
         "filename": "ALB/img_02491.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -158607,7 +158477,6 @@
     {
         "class": "image",
         "filename": "ALB/img_07437.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -158746,7 +158615,6 @@
     {
         "class": "image",
         "filename": "YFT/img_06593.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -159645,7 +159513,6 @@
     {
         "class": "image",
         "filename": "YFT/img_01113.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -159672,7 +159539,6 @@
     {
         "class": "image",
         "filename": "YFT/img_02562.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -159699,7 +159565,6 @@
     {
         "class": "image",
         "filename": "YFT/img_05172.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -159726,7 +159591,6 @@
     {
         "class": "image",
         "filename": "YFT/img_04413.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -159753,7 +159617,6 @@
     {
         "class": "image",
         "filename": "YFT/img_07569.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -159780,7 +159643,6 @@
     {
         "class": "image",
         "filename": "YFT/img_05708.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -159807,7 +159669,6 @@
     {
         "class": "image",
         "filename": "YFT/img_04360.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -159834,7 +159695,6 @@
     {
         "class": "image",
         "filename": "YFT/img_05903.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -159861,7 +159721,6 @@
     {
         "class": "image",
         "filename": "YFT/img_00704.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -159888,7 +159747,6 @@
     {
         "class": "image",
         "filename": "YFT/img_02104.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -159915,7 +159773,6 @@
     {
         "class": "image",
         "filename": "YFT/img_02787.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -159942,7 +159799,6 @@
     {
         "class": "image",
         "filename": "YFT/img_05706.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -159969,7 +159825,6 @@
     {
         "class": "image",
         "filename": "YFT/img_01747.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -159996,7 +159851,6 @@
     {
         "class": "image",
         "filename": "YFT/img_05669.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -160023,7 +159877,6 @@
     {
         "class": "image",
         "filename": "YFT/img_06486.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -160050,7 +159903,6 @@
     {
         "class": "image",
         "filename": "YFT/img_05347.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -160077,7 +159929,6 @@
     {
         "class": "image",
         "filename": "YFT/img_02858.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -160104,7 +159955,6 @@
     {
         "class": "image",
         "filename": "YFT/img_00872.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -160131,7 +159981,6 @@
     {
         "class": "image",
         "filename": "YFT/img_01516.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -160158,7 +160007,6 @@
     {
         "class": "image",
         "filename": "YFT/img_03939.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -160185,7 +160033,6 @@
     {
         "class": "image",
         "filename": "YFT/img_07472.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -160212,7 +160059,6 @@
     {
         "class": "image",
         "filename": "YFT/img_04551.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -160239,7 +160085,6 @@
     {
         "class": "image",
         "filename": "YFT/img_07750.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -160266,7 +160111,6 @@
     {
         "class": "image",
         "filename": "YFT/img_01518.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -160293,7 +160137,6 @@
     {
         "class": "image",
         "filename": "YFT/img_00420.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -160320,7 +160163,6 @@
     {
         "class": "image",
         "filename": "YFT/img_07665.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -160347,7 +160189,6 @@
     {
         "class": "image",
         "filename": "YFT/img_00540.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -160374,7 +160215,6 @@
     {
         "class": "image",
         "filename": "YFT/img_02179.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -160401,7 +160241,6 @@
     {
         "class": "image",
         "filename": "YFT/img_07069.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -160428,7 +160267,6 @@
     {
         "class": "image",
         "filename": "YFT/img_07712.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -162699,7 +162537,6 @@
     {
         "class": "image",
         "filename": "ALB/img_01364.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -162726,7 +162563,6 @@
     {
         "class": "image",
         "filename": "ALB/img_02645.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -162809,7 +162645,6 @@
     {
         "class": "image",
         "filename": "ALB/img_03758.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -162836,7 +162671,6 @@
     {
         "class": "image",
         "filename": "ALB/img_04583.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -162863,7 +162697,6 @@
     {
         "class": "image",
         "filename": "ALB/img_06850.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -162890,7 +162723,6 @@
     {
         "class": "image",
         "filename": "ALB/img_04490.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -162917,7 +162749,6 @@
     {
         "class": "image",
         "filename": "ALB/img_07652.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -162944,7 +162775,6 @@
     {
         "class": "image",
         "filename": "ALB/img_02913.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -162971,7 +162801,6 @@
     {
         "class": "image",
         "filename": "ALB/img_03373.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -163248,7 +163077,6 @@
     {
         "class": "image",
         "filename": "ALB/img_03758.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -163275,7 +163103,6 @@
     {
         "class": "image",
         "filename": "ALB/img_04583.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -163302,7 +163129,6 @@
     {
         "class": "image",
         "filename": "ALB/img_06850.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -163329,7 +163155,6 @@
     {
         "class": "image",
         "filename": "ALB/img_04490.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -163356,7 +163181,6 @@
     {
         "class": "image",
         "filename": "ALB/img_07652.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -163383,7 +163207,6 @@
     {
         "class": "image",
         "filename": "ALB/img_02913.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -163410,7 +163233,6 @@
     {
         "class": "image",
         "filename": "ALB/img_03373.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -163437,7 +163259,6 @@
     {
         "class": "image",
         "filename": "ALB/img_00097.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -163464,7 +163285,6 @@
     {
         "class": "image",
         "filename": "ALB/img_04583.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -163491,7 +163311,6 @@
     {
         "class": "image",
         "filename": "ALB/img_06850.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -163686,7 +163505,6 @@
     {
         "class": "image",
         "filename": "ALB/img_07445.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -163741,7 +163559,6 @@
     {
         "class": "image",
         "filename": "ALB/img_07445.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -163796,7 +163613,6 @@
     {
         "class": "image",
         "filename": "ALB/img_04043.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -163823,7 +163639,6 @@
     {
         "class": "image",
         "filename": "ALB/img_07114.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -163850,7 +163665,6 @@
     {
         "class": "image",
         "filename": "ALB/img_01464.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -163877,7 +163691,6 @@
     {
         "class": "image",
         "filename": "ALB/img_07374.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -164016,7 +163829,6 @@
     {
         "class": "image",
         "filename": "ALB/img_02658.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -164043,7 +163855,6 @@
     {
         "class": "image",
         "filename": "ALB/img_06080.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -164460,7 +164271,6 @@
     {
         "class": "image",
         "filename": "ALB/img_05709.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -164487,7 +164297,6 @@
     {
         "class": "image",
         "filename": "ALB/img_06184.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -164514,7 +164323,6 @@
     {
         "class": "image",
         "filename": "ALB/img_01641.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -164541,7 +164349,6 @@
     {
         "class": "image",
         "filename": "ALB/img_01205.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -164568,7 +164375,6 @@
     {
         "class": "image",
         "filename": "ALB/img_07801.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -164595,7 +164401,6 @@
     {
         "class": "image",
         "filename": "ALB/img_04008.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -164622,7 +164427,6 @@
     {
         "class": "image",
         "filename": "ALB/img_07520.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -164649,7 +164453,6 @@
     {
         "class": "image",
         "filename": "ALB/img_05408.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -164676,7 +164479,6 @@
     {
         "class": "image",
         "filename": "ALB/img_07726.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -164703,7 +164505,6 @@
     {
         "class": "image",
         "filename": "ALB/img_00461.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -164730,7 +164531,6 @@
     {
         "class": "image",
         "filename": "ALB/img_01029.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -164757,7 +164557,6 @@
     {
         "class": "image",
         "filename": "ALB/img_03224.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -164812,7 +164611,6 @@
     {
         "class": "image",
         "filename": "ALB/img_05228.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -164839,7 +164637,6 @@
     {
         "class": "image",
         "filename": "ALB/img_01196.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -164866,7 +164663,6 @@
     {
         "class": "image",
         "filename": "ALB/img_05228.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -164893,7 +164689,6 @@
     {
         "class": "image",
         "filename": "ALB/img_01196.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -164920,7 +164715,6 @@
     {
         "class": "image",
         "filename": "ALB/img_05228.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -164975,7 +164769,6 @@
     {
         "class": "image",
         "filename": "ALB/img_07444.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -165002,7 +164795,6 @@
     {
         "class": "image",
         "filename": "ALB/img_03486.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -165029,7 +164821,6 @@
     {
         "class": "image",
         "filename": "ALB/img_04460.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -165056,7 +164847,6 @@
     {
         "class": "image",
         "filename": "ALB/img_07444.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -165083,7 +164873,6 @@
     {
         "class": "image",
         "filename": "ALB/img_03486.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -165110,7 +164899,6 @@
     {
         "class": "image",
         "filename": "ALB/img_04460.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -165137,7 +164925,6 @@
     {
         "class": "image",
         "filename": "ALB/img_07444.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -165164,7 +164951,6 @@
     {
         "class": "image",
         "filename": "ALB/img_03486.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -165191,7 +164977,6 @@
     {
         "class": "image",
         "filename": "ALB/img_04460.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -165606,7 +165391,6 @@
     {
         "class": "image",
         "filename": "BET/img_03287.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -165633,7 +165417,6 @@
     {
         "class": "image",
         "filename": "BET/img_04463.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -165660,7 +165443,6 @@
     {
         "class": "image",
         "filename": "BET/img_04670.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -165687,7 +165469,6 @@
     {
         "class": "image",
         "filename": "BET/img_06983.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -165714,7 +165495,6 @@
     {
         "class": "image",
         "filename": "ALB/img_01362.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -165741,7 +165521,6 @@
     {
         "class": "image",
         "filename": "ALB/img_01362.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -165768,7 +165547,6 @@
     {
         "class": "image",
         "filename": "ALB/img_01362.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -165795,7 +165573,6 @@
     {
         "class": "image",
         "filename": "ALB/img_01362.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -165822,7 +165599,6 @@
     {
         "class": "image",
         "filename": "ALB/img_01936.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -165849,7 +165625,6 @@
     {
         "class": "image",
         "filename": "ALB/img_01936.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -165876,7 +165651,6 @@
     {
         "class": "image",
         "filename": "ALB/img_01936.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -165929,7 +165703,6 @@
     {
         "class": "image",
         "filename": "BET/img_05450.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -165984,7 +165757,6 @@
     {
         "class": "image",
         "filename": "ALB/img_01917.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -166011,7 +165783,6 @@
     {
         "class": "image",
         "filename": "ALB/img_02933.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -166066,7 +165837,6 @@
     {
         "class": "image",
         "filename": "ALB/img_01980.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -166093,7 +165863,6 @@
     {
         "class": "image",
         "filename": "ALB/img_05472.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -166120,7 +165889,6 @@
     {
         "class": "image",
         "filename": "ALB/img_07126.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -166199,7 +165967,6 @@
     {
         "class": "image",
         "filename": "ALB/img_05675.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -166226,7 +165993,6 @@
     {
         "class": "image",
         "filename": "ALB/img_05710.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -166253,7 +166019,6 @@
     {
         "class": "image",
         "filename": "ALB/img_05710.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -166364,7 +166129,6 @@
     {
         "class": "image",
         "filename": "ALB/img_03067.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -166471,7 +166235,6 @@
     {
         "class": "image",
         "filename": "ALB/img_00020.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -166498,7 +166261,6 @@
     {
         "class": "image",
         "filename": "ALB/img_00020.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -166525,7 +166287,6 @@
     {
         "class": "image",
         "filename": "ALB/img_00020.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -166552,7 +166313,6 @@
     {
         "class": "image",
         "filename": "ALB/img_00020.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -166633,7 +166393,6 @@
     {
         "class": "image",
         "filename": "ALB/img_07657.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -166660,7 +166419,6 @@
     {
         "class": "image",
         "filename": "ALB/img_07657.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -166687,7 +166445,6 @@
     {
         "class": "image",
         "filename": "ALB/img_07657.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -166714,7 +166471,6 @@
     {
         "class": "image",
         "filename": "ALB/img_07657.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -166825,7 +166581,6 @@
     {
         "class": "image",
         "filename": "ALB/img_00381.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -166852,7 +166607,6 @@
     {
         "class": "image",
         "filename": "ALB/img_00381.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -167087,7 +166841,6 @@
     {
         "class": "image",
         "filename": "ALB/img_04379.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -167168,7 +166921,6 @@
     {
         "class": "image",
         "filename": "ALB/img_07133.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -167405,7 +167157,6 @@
     {
         "class": "image",
         "filename": "ALB/img_07299.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -167432,7 +167183,6 @@
     {
         "class": "image",
         "filename": "ALB/img_07299.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -168344,7 +168094,6 @@
     {
         "class": "image",
         "filename": "YFT/img_00827.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -168371,7 +168120,6 @@
     {
         "class": "image",
         "filename": "YFT/img_02365.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -168398,7 +168146,6 @@
     {
         "class": "image",
         "filename": "YFT/img_06138.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -168425,7 +168172,6 @@
     {
         "class": "image",
         "filename": "YFT/img_00900.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -168452,7 +168198,6 @@
     {
         "class": "image",
         "filename": "YFT/img_03101.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -168479,7 +168224,6 @@
     {
         "class": "image",
         "filename": "YFT/img_03540.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -168506,7 +168250,6 @@
     {
         "class": "image",
         "filename": "YFT/img_05333.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -168533,7 +168276,6 @@
     {
         "class": "image",
         "filename": "YFT/img_02919.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -168560,7 +168302,6 @@
     {
         "class": "image",
         "filename": "YFT/img_02918.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -168587,7 +168328,6 @@
     {
         "class": "image",
         "filename": "YFT/img_07400.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -168614,7 +168354,6 @@
     {
         "class": "image",
         "filename": "YFT/img_01842.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -168641,7 +168380,6 @@
     {
         "class": "image",
         "filename": "YFT/img_03035.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -168668,7 +168406,6 @@
     {
         "class": "image",
         "filename": "YFT/img_06304.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -168695,7 +168432,6 @@
     {
         "class": "image",
         "filename": "YFT/img_00061.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -168722,7 +168458,6 @@
     {
         "class": "image",
         "filename": "YFT/img_06535.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -168749,7 +168484,6 @@
     {
         "class": "image",
         "filename": "YFT/img_05656.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -168776,7 +168510,6 @@
     {
         "class": "image",
         "filename": "YFT/img_01469.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -168803,7 +168536,6 @@
     {
         "class": "image",
         "filename": "YFT/img_02846.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -168830,7 +168562,6 @@
     {
         "class": "image",
         "filename": "YFT/img_02278.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -168857,7 +168588,6 @@
     {
         "class": "image",
         "filename": "YFT/img_03396.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -168884,7 +168614,6 @@
     {
         "class": "image",
         "filename": "YFT/img_03710.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -168965,7 +168694,6 @@
     {
         "class": "image",
         "filename": "ALB/img_06313.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -169018,7 +168746,6 @@
     {
         "class": "image",
         "filename": "ALB/img_03524.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -169073,7 +168800,6 @@
     {
         "class": "image",
         "filename": "ALB/img_04915.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -169128,7 +168854,6 @@
     {
         "class": "image",
         "filename": "ALB/img_06514.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -169313,7 +169038,6 @@
     {
         "class": "image",
         "filename": "ALB/img_01636.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -169470,7 +169194,6 @@
     {
         "class": "image",
         "filename": "ALB/img_01079.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -169627,7 +169350,6 @@
     {
         "class": "image",
         "filename": "ALB/img_01934.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -169810,7 +169532,6 @@
     {
         "class": "image",
         "filename": "ALB/img_04917.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -169837,7 +169558,6 @@
     {
         "class": "image",
         "filename": "ALB/img_04917.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -169890,7 +169610,6 @@
     {
         "class": "image",
         "filename": "BET/img_07007.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -169917,7 +169636,6 @@
     {
         "class": "image",
         "filename": "BET/img_07007.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -169944,7 +169662,6 @@
     {
         "class": "image",
         "filename": "BET/img_07007.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -170025,7 +169742,6 @@
     {
         "class": "image",
         "filename": "BET/img_02097.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -170052,7 +169768,6 @@
     {
         "class": "image",
         "filename": "BET/img_02097.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -170079,7 +169794,6 @@
     {
         "class": "image",
         "filename": "BET/img_02097.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -170160,7 +169874,6 @@
     {
         "class": "image",
         "filename": "BET/img_01912.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -170187,7 +169900,6 @@
     {
         "class": "image",
         "filename": "BET/img_01912.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -170214,7 +169926,6 @@
     {
         "class": "image",
         "filename": "BET/img_01912.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -170295,7 +170006,6 @@
     {
         "class": "image",
         "filename": "BET/img_06827.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -170322,7 +170032,6 @@
     {
         "class": "image",
         "filename": "BET/img_06827.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -170349,7 +170058,6 @@
     {
         "class": "image",
         "filename": "BET/img_06827.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -170430,7 +170138,6 @@
     {
         "class": "image",
         "filename": "BET/img_02139.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -170457,7 +170164,6 @@
     {
         "class": "image",
         "filename": "BET/img_02139.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -170484,7 +170190,6 @@
     {
         "class": "image",
         "filename": "BET/img_02139.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -170565,7 +170270,6 @@
     {
         "class": "image",
         "filename": "BET/img_01194.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -170592,7 +170296,6 @@
     {
         "class": "image",
         "filename": "BET/img_01194.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -170619,7 +170322,6 @@
     {
         "class": "image",
         "filename": "BET/img_01194.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -170700,7 +170402,6 @@
     {
         "class": "image",
         "filename": "BET/img_02498.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -170727,7 +170428,6 @@
     {
         "class": "image",
         "filename": "BET/img_02498.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -170754,7 +170454,6 @@
     {
         "class": "image",
         "filename": "BET/img_02498.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -170835,7 +170534,6 @@
     {
         "class": "image",
         "filename": "BET/img_00443.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -170862,7 +170560,6 @@
     {
         "class": "image",
         "filename": "BET/img_00443.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -170971,7 +170668,6 @@
     {
         "class": "image",
         "filename": "BET/img_07825.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -170998,7 +170694,6 @@
     {
         "class": "image",
         "filename": "BET/img_07825.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -171079,7 +170774,6 @@
     {
         "class": "image",
         "filename": "BET/img_02358.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -171106,7 +170800,6 @@
     {
         "class": "image",
         "filename": "BET/img_02358.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -171187,7 +170880,6 @@
     {
         "class": "image",
         "filename": "BET/img_04557.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -171214,7 +170906,6 @@
     {
         "class": "image",
         "filename": "BET/img_04557.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -171269,7 +170960,6 @@
     {
         "class": "image",
         "filename": "ALB/img_01265.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -171296,7 +170986,6 @@
     {
         "class": "image",
         "filename": "ALB/img_01265.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -171323,7 +171012,6 @@
     {
         "class": "image",
         "filename": "ALB/img_01265.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -171350,7 +171038,6 @@
     {
         "class": "image",
         "filename": "ALB/img_03552.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -171377,7 +171064,6 @@
     {
         "class": "image",
         "filename": "ALB/img_03552.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -171620,7 +171306,6 @@
     {
         "class": "image",
         "filename": "ALB/img_01129.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -171647,7 +171332,6 @@
     {
         "class": "image",
         "filename": "ALB/img_01129.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -171702,7 +171386,6 @@
     {
         "class": "image",
         "filename": "ALB/img_06064.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -171729,7 +171412,6 @@
     {
         "class": "image",
         "filename": "ALB/img_06064.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -171784,7 +171466,6 @@
     {
         "class": "image",
         "filename": "ALB/img_02586.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -171811,7 +171492,6 @@
     {
         "class": "image",
         "filename": "ALB/img_02586.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -171866,7 +171546,6 @@
     {
         "class": "image",
         "filename": "ALB/img_07814.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -171893,7 +171572,6 @@
     {
         "class": "image",
         "filename": "ALB/img_07814.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -171948,7 +171626,6 @@
     {
         "class": "image",
         "filename": "ALB/img_00356.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -171975,7 +171652,6 @@
     {
         "class": "image",
         "filename": "ALB/img_00356.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -172030,7 +171706,6 @@
     {
         "class": "image",
         "filename": "ALB/img_06185.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -172057,7 +171732,6 @@
     {
         "class": "image",
         "filename": "ALB/img_06185.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -172112,7 +171786,6 @@
     {
         "class": "image",
         "filename": "ALB/img_05179.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -172167,7 +171840,6 @@
     {
         "class": "image",
         "filename": "ALB/img_05713.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -172222,7 +171894,6 @@
     {
         "class": "image",
         "filename": "ALB/img_07057.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -172277,7 +171948,6 @@
     {
         "class": "image",
         "filename": "ALB/img_01278.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -172332,7 +172002,6 @@
     {
         "class": "image",
         "filename": "ALB/img_07218.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -173049,7 +172718,6 @@
     {
         "class": "image",
         "filename": "ALB/img_00793.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -173102,7 +172770,6 @@
     {
         "class": "image",
         "filename": "ALB/img_00337.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -173129,7 +172796,6 @@
     {
         "class": "image",
         "filename": "ALB/img_00337.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -173156,7 +172822,6 @@
     {
         "class": "image",
         "filename": "ALB/img_00337.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -173183,7 +172848,6 @@
     {
         "class": "image",
         "filename": "BET/img_05110.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -173210,7 +172874,6 @@
     {
         "class": "image",
         "filename": "BET/img_07311.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -173237,7 +172900,6 @@
     {
         "class": "image",
         "filename": "BET/img_00363.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -173264,7 +172926,6 @@
     {
         "class": "image",
         "filename": "BET/img_02840.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -173291,7 +172952,6 @@
     {
         "class": "image",
         "filename": "BET/img_04179.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -173318,7 +172978,6 @@
     {
         "class": "image",
         "filename": "BET/img_04938.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -173345,7 +173004,6 @@
     {
         "class": "image",
         "filename": "BET/img_05431.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -173372,7 +173030,6 @@
     {
         "class": "image",
         "filename": "BET/img_00225.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -173399,7 +173056,6 @@
     {
         "class": "image",
         "filename": "BET/img_04048.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -173426,7 +173082,6 @@
     {
         "class": "image",
         "filename": "BET/img_05974.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -173453,7 +173108,6 @@
     {
         "class": "image",
         "filename": "BET/img_02206.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -173480,7 +173134,6 @@
     {
         "class": "image",
         "filename": "BET/img_01218.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -173507,7 +173160,6 @@
     {
         "class": "image",
         "filename": "BET/img_01234.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -173534,7 +173186,6 @@
     {
         "class": "image",
         "filename": "BET/img_05065.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -173561,7 +173212,6 @@
     {
         "class": "image",
         "filename": "BET/img_07804.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -173588,7 +173238,6 @@
     {
         "class": "image",
         "filename": "BET/img_04304.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -173615,7 +173264,6 @@
     {
         "class": "image",
         "filename": "BET/img_05402.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -173642,7 +173290,6 @@
     {
         "class": "image",
         "filename": "BET/img_02967.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -173669,7 +173316,6 @@
     {
         "class": "image",
         "filename": "BET/img_07734.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -173696,7 +173342,6 @@
     {
         "class": "image",
         "filename": "ALB/img_07749.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -173723,7 +173368,6 @@
     {
         "class": "image",
         "filename": "ALB/img_01255.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -173750,7 +173394,6 @@
     {
         "class": "image",
         "filename": "ALB/img_01663.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -173777,7 +173420,6 @@
     {
         "class": "image",
         "filename": "ALB/img_03350.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -173804,7 +173446,6 @@
     {
         "class": "image",
         "filename": "ALB/img_03487.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -173831,7 +173472,6 @@
     {
         "class": "image",
         "filename": "ALB/img_06648.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -173858,7 +173498,6 @@
     {
         "class": "image",
         "filename": "ALB/img_05597.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -173885,7 +173524,6 @@
     {
         "class": "image",
         "filename": "ALB/img_00705.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -173912,7 +173550,6 @@
     {
         "class": "image",
         "filename": "ALB/img_07766.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -173939,7 +173576,6 @@
     {
         "class": "image",
         "filename": "ALB/img_05161.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -173966,7 +173602,6 @@
     {
         "class": "image",
         "filename": "ALB/img_04361.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -173993,7 +173628,6 @@
     {
         "class": "image",
         "filename": "ALB/img_06647.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -174280,7 +173914,6 @@
     {
         "class": "image",
         "filename": "ALB/img_01206.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -174437,7 +174070,6 @@
     {
         "class": "image",
         "filename": "ALB/img_00396.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -174464,7 +174096,6 @@
     {
         "class": "image",
         "filename": "ALB/img_01357.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -174491,7 +174122,6 @@
     {
         "class": "image",
         "filename": "ALB/img_07078.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -174856,7 +174486,6 @@
     {
         "class": "image",
         "filename": "ALB/img_07001.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -174909,7 +174538,6 @@
     {
         "class": "image",
         "filename": "ALB/img_06286.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -174962,7 +174590,6 @@
     {
         "class": "image",
         "filename": "ALB/img_06627.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -175015,7 +174642,6 @@
     {
         "class": "image",
         "filename": "ALB/img_05145.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -175068,7 +174694,6 @@
     {
         "class": "image",
         "filename": "ALB/img_06360.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -176215,7 +175840,6 @@
     {
         "class": "image",
         "filename": "ALB/img_04517.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -176296,7 +175920,6 @@
     {
         "class": "image",
         "filename": "ALB/img_06497.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -176323,7 +175946,6 @@
     {
         "class": "image",
         "filename": "ALB/img_02197.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -176350,7 +175972,6 @@
     {
         "class": "image",
         "filename": "ALB/img_06393.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -176377,7 +175998,6 @@
     {
         "class": "image",
         "filename": "ALB/img_02382.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -176404,7 +176024,6 @@
     {
         "class": "image",
         "filename": "ALB/img_05193.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -176511,7 +176130,6 @@
     {
         "class": "image",
         "filename": "ALB/img_04092.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -176538,7 +176156,6 @@
     {
         "class": "image",
         "filename": "ALB/img_01804.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -176565,7 +176182,6 @@
     {
         "class": "image",
         "filename": "ALB/img_01950.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -176592,7 +176208,6 @@
     {
         "class": "image",
         "filename": "ALB/img_02938.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -176619,7 +176234,6 @@
     {
         "class": "image",
         "filename": "ALB/img_05043.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -176646,7 +176260,6 @@
     {
         "class": "image",
         "filename": "ALB/img_04633.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -176673,7 +176286,6 @@
     {
         "class": "image",
         "filename": "ALB/img_06437.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -176700,7 +176312,6 @@
     {
         "class": "image",
         "filename": "ALB/img_04480.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -176727,7 +176338,6 @@
     {
         "class": "image",
         "filename": "ALB/img_06252.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -176754,7 +176364,6 @@
     {
         "class": "image",
         "filename": "ALB/img_07651.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -176833,7 +176442,6 @@
     {
         "class": "image",
         "filename": "ALB/img_03842.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -176860,7 +176468,6 @@
     {
         "class": "image",
         "filename": "ALB/img_01558.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -176887,7 +176494,6 @@
     {
         "class": "image",
         "filename": "ALB/img_03535.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -176914,7 +176520,6 @@
     {
         "class": "image",
         "filename": "ALB/img_02189.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -176941,7 +176546,6 @@
     {
         "class": "image",
         "filename": "ALB/img_03356.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -176968,7 +176572,6 @@
     {
         "class": "image",
         "filename": "ALB/img_05852.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -176995,7 +176598,6 @@
     {
         "class": "image",
         "filename": "ALB/img_00447.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -177362,7 +176964,6 @@
     {
         "class": "image",
         "filename": "ALB/img_00208.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -177467,7 +177068,6 @@
     {
         "class": "image",
         "filename": "ALB/img_00208.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -177522,7 +177122,6 @@
     {
         "class": "image",
         "filename": "ALB/img_00502.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -177653,7 +177252,6 @@
     {
         "class": "image",
         "filename": "ALB/img_00502.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -177708,7 +177306,6 @@
     {
         "class": "image",
         "filename": "ALB/img_05836.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -177735,7 +177332,6 @@
     {
         "class": "image",
         "filename": "ALB/img_00561.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -177762,7 +177358,6 @@
     {
         "class": "image",
         "filename": "ALB/img_02514.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -177789,7 +177384,6 @@
     {
         "class": "image",
         "filename": "ALB/img_03700.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -177816,7 +177410,6 @@
     {
         "class": "image",
         "filename": "ALB/img_04950.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -177843,7 +177436,6 @@
     {
         "class": "image",
         "filename": "ALB/img_01338.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -177870,7 +177462,6 @@
     {
         "class": "image",
         "filename": "ALB/img_03112.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -178268,7 +177859,6 @@
     {
         "class": "image",
         "filename": "ALB/img_00342.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -178295,7 +177885,6 @@
     {
         "class": "image",
         "filename": "ALB/img_01778.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -178322,7 +177911,6 @@
     {
         "class": "image",
         "filename": "ALB/img_04893.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -178349,7 +177937,6 @@
     {
         "class": "image",
         "filename": "ALB/img_03687.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -178376,7 +177963,6 @@
     {
         "class": "image",
         "filename": "ALB/img_03748.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -178559,7 +178145,6 @@
     {
         "class": "image",
         "filename": "ALB/img_04893.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -179068,7 +178653,6 @@
     {
         "class": "image",
         "filename": "ALB/img_05313.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -179095,7 +178679,6 @@
     {
         "class": "image",
         "filename": "ALB/img_05313.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -179174,7 +178757,6 @@
     {
         "class": "image",
         "filename": "ALB/img_07291.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -179201,7 +178783,6 @@
     {
         "class": "image",
         "filename": "ALB/img_07291.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -179306,7 +178887,6 @@
     {
         "class": "image",
         "filename": "ALB/img_07720.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -179361,7 +178941,6 @@
     {
         "class": "image",
         "filename": "ALB/img_07384.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -179834,7 +179413,6 @@
     {
         "class": "image",
         "filename": "ALB/img_07511.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -180175,7 +179753,6 @@
     {
         "class": "image",
         "filename": "ALB/img_03320.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -180202,7 +179779,6 @@
     {
         "class": "image",
         "filename": "ALB/img_06561.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -180229,7 +179805,6 @@
     {
         "class": "image",
         "filename": "ALB/img_01796.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -180256,7 +179831,6 @@
     {
         "class": "image",
         "filename": "ALB/img_04326.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -180283,7 +179857,6 @@
     {
         "class": "image",
         "filename": "ALB/img_00687.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -180310,7 +179883,6 @@
     {
         "class": "image",
         "filename": "ALB/img_07398.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -180337,7 +179909,6 @@
     {
         "class": "image",
         "filename": "ALB/img_04301.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -180364,7 +179935,6 @@
     {
         "class": "image",
         "filename": "ALB/img_04336.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -180391,7 +179961,6 @@
     {
         "class": "image",
         "filename": "ALB/img_05158.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -180548,7 +180117,6 @@
     {
         "class": "image",
         "filename": "ALB/img_01909.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -180575,7 +180143,6 @@
     {
         "class": "image",
         "filename": "ALB/img_02373.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -180602,7 +180169,6 @@
     {
         "class": "image",
         "filename": "ALB/img_01390.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -180629,7 +180195,6 @@
     {
         "class": "image",
         "filename": "ALB/img_01355.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -180656,7 +180221,6 @@
     {
         "class": "image",
         "filename": "ALB/img_05618.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -181755,7 +181319,6 @@
     {
         "class": "image",
         "filename": "ALB/img_03625.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -181782,7 +181345,6 @@
     {
         "class": "image",
         "filename": "ALB/img_05778.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -181861,7 +181423,6 @@
     {
         "class": "image",
         "filename": "ALB/img_02992.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -181914,7 +181475,6 @@
     {
         "class": "image",
         "filename": "ALB/img_03666.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -181941,7 +181501,6 @@
     {
         "class": "image",
         "filename": "ALB/img_06039.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -182104,7 +181663,6 @@
     {
         "class": "image",
         "filename": "ALB/img_03031.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -182131,7 +181689,6 @@
     {
         "class": "image",
         "filename": "ALB/img_06390.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -182158,7 +181715,6 @@
     {
         "class": "image",
         "filename": "ALB/img_05815.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -182239,7 +181795,6 @@
     {
         "class": "image",
         "filename": "ALB/img_04796.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -182266,7 +181821,6 @@
     {
         "class": "image",
         "filename": "ALB/img_03212.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -182293,7 +181847,6 @@
     {
         "class": "image",
         "filename": "ALB/img_04561.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -182320,7 +181873,6 @@
     {
         "class": "image",
         "filename": "ALB/img_03662.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -182347,7 +181899,6 @@
     {
         "class": "image",
         "filename": "ALB/img_03003.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -182374,7 +181925,6 @@
     {
         "class": "image",
         "filename": "ALB/img_02359.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -182557,7 +182107,6 @@
     {
         "class": "image",
         "filename": "ALB/img_02885.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -182610,7 +182159,6 @@
     {
         "class": "image",
         "filename": "BET/img_00435.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -182637,7 +182185,6 @@
     {
         "class": "image",
         "filename": "BET/img_00435.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -182664,7 +182211,6 @@
     {
         "class": "image",
         "filename": "BET/img_02742.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -182691,7 +182237,6 @@
     {
         "class": "image",
         "filename": "BET/img_02742.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -182718,7 +182263,6 @@
     {
         "class": "image",
         "filename": "BET/img_03846.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -182745,7 +182289,6 @@
     {
         "class": "image",
         "filename": "BET/img_06636.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -182772,7 +182315,6 @@
     {
         "class": "image",
         "filename": "BET/img_03846.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -182799,7 +182341,6 @@
     {
         "class": "image",
         "filename": "BET/img_06636.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -183010,7 +182551,6 @@
     {
         "class": "image",
         "filename": "ALB/img_01243.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -183037,7 +182577,6 @@
     {
         "class": "image",
         "filename": "ALB/img_01243.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -183064,7 +182603,6 @@
     {
         "class": "image",
         "filename": "ALB/img_01243.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -183119,7 +182657,6 @@
     {
         "class": "image",
         "filename": "ALB/img_01243.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -183146,7 +182683,6 @@
     {
         "class": "image",
         "filename": "YFT/img_04698.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -183173,7 +182709,6 @@
     {
         "class": "image",
         "filename": "YFT/img_00221.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -183200,7 +182735,6 @@
     {
         "class": "image",
         "filename": "YFT/img_04120.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -183227,7 +182761,6 @@
     {
         "class": "image",
         "filename": "YFT/img_04267.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -183254,7 +182787,6 @@
     {
         "class": "image",
         "filename": "YFT/img_00801.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -183281,7 +182813,6 @@
     {
         "class": "image",
         "filename": "YFT/img_06858.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -183308,7 +182839,6 @@
     {
         "class": "image",
         "filename": "YFT/img_01973.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -183335,7 +182865,6 @@
     {
         "class": "image",
         "filename": "YFT/img_07588.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -183362,7 +182891,6 @@
     {
         "class": "image",
         "filename": "YFT/img_00501.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -183389,7 +182917,6 @@
     {
         "class": "image",
         "filename": "YFT/img_00370.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -183416,7 +182943,6 @@
     {
         "class": "image",
         "filename": "YFT/img_07217.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -183443,7 +182969,6 @@
     {
         "class": "image",
         "filename": "YFT/img_00284.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -183470,7 +182995,6 @@
     {
         "class": "image",
         "filename": "YFT/img_01358.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -183553,7 +183077,6 @@
     {
         "class": "image",
         "filename": "ALB/img_05397.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -183895,7 +183418,6 @@
     {
         "class": "image",
         "filename": "ALB/img_07174.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -184026,7 +183548,6 @@
     {
         "class": "image",
         "filename": "ALB/img_03040.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -184209,7 +183730,6 @@
     {
         "class": "image",
         "filename": "ALB/img_06716.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -184236,7 +183756,6 @@
     {
         "class": "image",
         "filename": "ALB/img_06823.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -184529,7 +184048,6 @@
     {
         "class": "image",
         "filename": "ALB/img_01374.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -184688,7 +184206,6 @@
     {
         "class": "image",
         "filename": "ALB/img_04441.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -184741,7 +184258,6 @@
     {
         "class": "image",
         "filename": "BET/img_01002.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -184768,7 +184284,6 @@
     {
         "class": "image",
         "filename": "BET/img_00158.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -184795,7 +184310,6 @@
     {
         "class": "image",
         "filename": "BET/img_07519.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -184984,7 +184498,6 @@
     {
         "class": "image",
         "filename": "BET/img_07440.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -185011,7 +184524,6 @@
     {
         "class": "image",
         "filename": "BET/img_00630.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -185038,7 +184550,6 @@
     {
         "class": "image",
         "filename": "BET/img_01351.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -185065,7 +184576,6 @@
     {
         "class": "image",
         "filename": "BET/img_04931.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -185092,7 +184602,6 @@
     {
         "class": "image",
         "filename": "BET/img_06453.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -185119,7 +184628,6 @@
     {
         "class": "image",
         "filename": "BET/img_07579.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -185146,7 +184654,6 @@
     {
         "class": "image",
         "filename": "BET/img_02969.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -185407,7 +184914,6 @@
     {
         "class": "image",
         "filename": "ALB/img_01183.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -185434,7 +184940,6 @@
     {
         "class": "image",
         "filename": "ALB/img_07009.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -185461,7 +184966,6 @@
     {
         "class": "image",
         "filename": "ALB/img_02201.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -185488,7 +184992,6 @@
     {
         "class": "image",
         "filename": "ALB/img_04762.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -185515,7 +185018,6 @@
     {
         "class": "image",
         "filename": "ALB/img_01032.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -186218,7 +185720,6 @@
     {
         "class": "image",
         "filename": "YFT/img_00214.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -186245,7 +185746,6 @@
     {
         "class": "image",
         "filename": "YFT/img_07911.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -186272,7 +185772,6 @@
     {
         "class": "image",
         "filename": "YFT/img_02014.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -186299,7 +185798,6 @@
     {
         "class": "image",
         "filename": "YFT/img_06452.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -186326,7 +185824,6 @@
     {
         "class": "image",
         "filename": "YFT/img_04817.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -186353,7 +185850,6 @@
     {
         "class": "image",
         "filename": "YFT/img_06132.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -186548,7 +186044,6 @@
     {
         "class": "image",
         "filename": "ALB/img_05226.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -186705,7 +186200,6 @@
     {
         "class": "image",
         "filename": "ALB/img_04062.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -186732,7 +186226,6 @@
     {
         "class": "image",
         "filename": "ALB/img_04875.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -186759,7 +186252,6 @@
     {
         "class": "image",
         "filename": "ALB/img_05309.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -186786,7 +186278,6 @@
     {
         "class": "image",
         "filename": "ALB/img_01095.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -186813,7 +186304,6 @@
     {
         "class": "image",
         "filename": "ALB/img_01480.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -186840,7 +186330,6 @@
     {
         "class": "image",
         "filename": "ALB/img_03515.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -187133,7 +186622,6 @@
     {
         "class": "image",
         "filename": "ALB/img_03293.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -187160,7 +186648,6 @@
     {
         "class": "image",
         "filename": "ALB/img_04309.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -187474,7 +186961,6 @@
     {
         "class": "image",
         "filename": "ALB/img_07470.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -187501,7 +186987,6 @@
     {
         "class": "image",
         "filename": "ALB/img_02883.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -187528,7 +187013,6 @@
     {
         "class": "image",
         "filename": "ALB/img_05554.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -187763,7 +187247,6 @@
     {
         "class": "image",
         "filename": "ALB/img_03884.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -187790,7 +187273,6 @@
     {
         "class": "image",
         "filename": "ALB/img_07862.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -187921,7 +187403,6 @@
     {
         "class": "image",
         "filename": "ALB/img_02032.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -187948,7 +187429,6 @@
     {
         "class": "image",
         "filename": "ALB/img_04822.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -187975,7 +187455,6 @@
     {
         "class": "image",
         "filename": "ALB/img_07740.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -188002,7 +187481,6 @@
     {
         "class": "image",
         "filename": "ALB/img_04822.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -188029,7 +187507,6 @@
     {
         "class": "image",
         "filename": "ALB/img_07740.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -188056,7 +187533,6 @@
     {
         "class": "image",
         "filename": "ALB/img_03011.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -188083,7 +187559,6 @@
     {
         "class": "image",
         "filename": "ALB/img_04890.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -188244,7 +187719,6 @@
     {
         "class": "image",
         "filename": "ALB/img_06774.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -188403,7 +187877,6 @@
     {
         "class": "image",
         "filename": "ALB/img_04543.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -188430,7 +187903,6 @@
     {
         "class": "image",
         "filename": "ALB/img_02039.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -188457,7 +187929,6 @@
     {
         "class": "image",
         "filename": "ALB/img_00401.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -188484,7 +187955,6 @@
     {
         "class": "image",
         "filename": "ALB/img_01580.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -188511,7 +187981,6 @@
     {
         "class": "image",
         "filename": "ALB/img_04543.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -188538,7 +188007,6 @@
     {
         "class": "image",
         "filename": "ALB/img_02039.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -188565,7 +188033,6 @@
     {
         "class": "image",
         "filename": "ALB/img_00401.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -188592,7 +188059,6 @@
     {
         "class": "image",
         "filename": "ALB/img_01580.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -188697,7 +188163,6 @@
     {
         "class": "image",
         "filename": "ALB/img_07705.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -188724,7 +188189,6 @@
     {
         "class": "image",
         "filename": "ALB/img_06058.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -188751,7 +188215,6 @@
     {
         "class": "image",
         "filename": "ALB/img_01954.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -188778,7 +188241,6 @@
     {
         "class": "image",
         "filename": "ALB/img_04543.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -188805,7 +188267,6 @@
     {
         "class": "image",
         "filename": "ALB/img_05053.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -188988,7 +188449,6 @@
     {
         "class": "image",
         "filename": "ALB/img_00869.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -189041,7 +188501,6 @@
     {
         "class": "image",
         "filename": "ALB/img_01655.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -189068,7 +188527,6 @@
     {
         "class": "image",
         "filename": "ALB/img_00866.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -189095,7 +188553,6 @@
     {
         "class": "image",
         "filename": "ALB/img_00869.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -189122,7 +188579,6 @@
     {
         "class": "image",
         "filename": "ALB/img_00029.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -190933,7 +190389,6 @@
     {
         "class": "image",
         "filename": "ALB/img_05810.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -191040,7 +190495,6 @@
     {
         "class": "image",
         "filename": "ALB/img_06629.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -191522,7 +190976,6 @@
     {
         "class": "image",
         "filename": "BET/img_02981.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -191549,7 +191002,6 @@
     {
         "class": "image",
         "filename": "BET/img_06862.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -191576,7 +191028,6 @@
     {
         "class": "image",
         "filename": "BET/img_00542.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -192497,7 +191948,6 @@
     {
         "class": "image",
         "filename": "ALB/img_03642.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -192550,7 +192000,6 @@
     {
         "class": "image",
         "filename": "ALB/img_05980.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -194171,7 +193620,6 @@
     {
         "class": "image",
         "filename": "ALB/img_02875.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -195711,7 +195159,6 @@
     {
         "class": "image",
         "filename": "ALB/img_07449.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -195738,7 +195185,6 @@
     {
         "class": "image",
         "filename": "ALB/img_07449.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -195849,7 +195295,6 @@
     {
         "class": "image",
         "filename": "ALB/img_01816.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -195876,7 +195321,6 @@
     {
         "class": "image",
         "filename": "ALB/img_01816.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -195903,7 +195347,6 @@
     {
         "class": "image",
         "filename": "ALB/img_01816.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -195986,7 +195429,6 @@
     {
         "class": "image",
         "filename": "ALB/img_03277.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -196013,7 +195455,6 @@
     {
         "class": "image",
         "filename": "ALB/img_03277.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -196040,7 +195481,6 @@
     {
         "class": "image",
         "filename": "ALB/img_03277.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -196123,7 +195563,6 @@
     {
         "class": "image",
         "filename": "ALB/img_00897.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -196150,7 +195589,6 @@
     {
         "class": "image",
         "filename": "ALB/img_00897.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -196567,7 +196005,6 @@
     {
         "class": "image",
         "filename": "ALB/img_02664.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -196594,7 +196031,6 @@
     {
         "class": "image",
         "filename": "ALB/img_05902.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -196621,7 +196057,6 @@
     {
         "class": "image",
         "filename": "ALB/img_04349.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -196648,7 +196083,6 @@
     {
         "class": "image",
         "filename": "ALB/img_06970.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -196675,7 +196109,6 @@
     {
         "class": "image",
         "filename": "ALB/img_01056.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -196702,7 +196135,6 @@
     {
         "class": "image",
         "filename": "ALB/img_07076.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -197417,7 +196849,6 @@
     {
         "class": "image",
         "filename": "ALB/img_01638.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -197444,7 +196875,6 @@
     {
         "class": "image",
         "filename": "ALB/img_01638.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -197471,7 +196901,6 @@
     {
         "class": "image",
         "filename": "ALB/img_00706.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -197498,7 +196927,6 @@
     {
         "class": "image",
         "filename": "ALB/img_06656.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -197525,7 +196953,6 @@
     {
         "class": "image",
         "filename": "ALB/img_02868.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -197552,7 +196979,6 @@
     {
         "class": "image",
         "filename": "ALB/img_02868.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -197579,7 +197005,6 @@
     {
         "class": "image",
         "filename": "ALB/img_03686.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -197606,7 +197031,6 @@
     {
         "class": "image",
         "filename": "ALB/img_03686.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
@@ -197769,7 +197193,6 @@
     {
         "class": "image",
         "filename": "ALB/img_05842.jpg",
-        "species": "UNKNOWN",
         "annotations": [
             {
                 "class": "fish",
