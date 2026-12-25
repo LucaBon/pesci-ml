@@ -112,12 +112,8 @@ def augment(image, rng, max_translation=0.2, max_degrees=5.0, max_color=0.1, max
                             int(distance * image.shape[0] * math.sin(direction)))
 
 
-def augment_photo(image, rng, max_degrees=10.0, max_zoom=0.2, max_translation=0.1, max_color=0.3):
-    """Variazione casuale di una foto intera: specchiature, rotazione, zoom e colori.
-
-    I colori variano molto perché ogni barca ha una luce diversa.
-    """
-    height, width = image.shape[:2]
+def _random_view(width, height, rng, max_degrees, max_zoom, max_translation):
+    """Specchiature, rotazione, zoom e spostamento casuali: (matrice, spostamento) dall'uscita alla foto."""
     angle = math.radians(rng.uniform(-max_degrees, max_degrees))
     zoom = rng.uniform(1 - max_zoom, 1 + max_zoom)
     a, b = math.cos(angle) / zoom, math.sin(angle) / zoom
@@ -125,8 +121,53 @@ def augment_photo(image, rng, max_degrees=10.0, max_zoom=0.2, max_translation=0.
     matrix = np.array([[a * flip_x, b * flip_y], [-b * flip_x, a * flip_y]])
     centre = np.array([width, height]) / 2
     shift = rng.uniform(-max_translation, max_translation, size=2) * (width, height)
-    offset = centre + shift - matrix @ centre
+    return matrix, centre + shift - matrix @ centre
+
+
+def _apply_view(image, matrix, offset, size):
     coefficients = (*matrix[0], offset[0], *matrix[1], offset[1])
-    image = np.asarray(Image.fromarray(image).transform(
-        (width, height), Image.Transform.AFFINE, coefficients, Image.Resampling.BILINEAR))
-    return scale_colors(image, max_color, rng)
+    return np.asarray(Image.fromarray(image).transform(
+        size, Image.Transform.AFFINE, coefficients, Image.Resampling.BILINEAR))
+
+
+def augment_photo(image, rng, max_degrees=10.0, max_zoom=0.2, max_translation=0.1, max_color=0.3,
+                  points=None):
+    """Variazione casuale di una foto intera: specchiature, rotazione, zoom e colori.
+
+    I colori variano molto perché ogni barca ha una luce diversa. Con points
+    (N x 2, in pixel) restituisce anche i punti spostati insieme alla foto.
+    """
+    height, width = image.shape[:2]
+    matrix, offset = _random_view(width, height, rng, max_degrees, max_zoom, max_translation)
+    image = scale_colors(_apply_view(image, matrix, offset, (width, height)), max_color, rng)
+    if points is None:
+        return image
+    return image, (points - offset) @ np.linalg.inv(matrix).T
+
+
+def normalize_colors(image, reference=None):
+    """Porta ogni canale a media 118 e deviazione 60, misurate su reference (di solito la foto intera).
+
+    Toglie le dominanti di colore, per esempio il verde delle foto notturne.
+    """
+    pixels = (image if reference is None else reference).reshape(-1, 3).astype(np.float32)
+    mean, deviation = pixels.mean(0), pixels.std(0) + 8  # 8: non amplifica il rumore
+    return np.clip((image - mean) / deviation * 60 + 118, 0, 255).astype(np.uint8)
+
+
+def fish_crop(image, points, size=(272, 136)):
+    """Pesce orizzontale, testa a destra e pinna superiore in alto, senza deformazioni.
+
+    points contiene testa, coda, pinna superiore e pinna inferiore (4 x 2, in pixel).
+    La finestra è lunga 1,2 volte la distanza tra testa e coda.
+    """
+    head, tail, up, low = np.asarray(points, dtype=float)
+    length = np.linalg.norm(head - tail)
+    if length == 0:
+        raise ValueError("Testa e coda coincidono")
+    right = (head - tail) / length
+    down = np.array([-right[1], right[0]])
+    if (low - up) @ down < 0:
+        down = -down
+    matrix = np.column_stack((right, down)) * 1.2 * length / size[0]
+    return _apply_view(image, matrix, (head + tail) / 2 - matrix @ np.array(size) / 2, size)
