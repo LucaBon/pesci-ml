@@ -32,8 +32,50 @@ def test_every_repository_file_loads(path):
     assert [i.key for i in items] == ["/".join(r["filename"].split("/")[-2:]) for r in raw]
 
 
+DEFINITIVE = ROOT / "annotations" / "ALL_clean_definitive.json"
+
+
 def test_definitive_file_has_no_problems():
-    assert [i.key for i in annotations.load(ANNOTATIONS_FILE) if annotations.problems(i)] == []
+    assert [i.key for i in annotations.load(DEFINITIVE) if annotations.problems(i)] == []
+
+
+def test_merged_file_is_the_merge_of_the_definitive_one():
+    items = annotations.load(DEFINITIVE)
+    merged, discarded = annotations.merge(items)
+    assert annotations.load(ANNOTATIONS_FILE) == merged
+    assert (len(items), len(merged), len(discarded)) == (3519, 3311, 208)
+    assert {i.key for i in items} == {i.key for i in merged}
+    # In questa foto ogni non_fish copriva l'altro pesce: manca finché non lo si riannota.
+    assert [i.key for i in merged if annotations.problems(i)] == ["YFT/img_03313.jpg"] * 2
+
+
+def test_iou():
+    rect = Rect("fish", 0, 0, 10, 10)
+    assert rect.iou(rect) == 1
+    assert rect.iou(Rect("fish", 5, 0, 10, 10)) == pytest.approx(1 / 3)
+    assert rect.iou(Rect("fish", 20, 20, 5, 5)) == 0
+
+
+def test_merge_keeps_the_last_annotation_of_the_same_fish():
+    first, last = make(), make(fish=Rect("fish", 11, 20, 40, 32))
+    other = make(filename="img_2.jpg")
+    assert annotations.merge([first, other, last]) == ([other, last], [(first, last)])
+
+
+def test_merge_keeps_two_fish_and_fixes_the_background():
+    far = Rect("fish", 58, 58, 20, 20)  # coperto dal non_fish di make()
+    clean = Rect("non_fish", 80, 5, 10, 10)
+    merged, discarded = annotations.merge([make(), make(fish=far, non_fish=clean)])
+    assert discarded == [] and [i.get("non_fish") for i in merged] == [clean, clean]
+
+    merged, _ = annotations.merge([make(), make(fish=far, non_fish=Rect("non_fish", 12, 22, 5, 5))])
+    assert all(s.name != "non_fish" for i in merged for s in i.shapes)
+
+
+def test_fins_flipped():
+    swapped = make(up_fin=Point("up_fin", 30, 45), low_fin=Point("low_fin", 30, 22))
+    assert annotations.fins_flipped(make(), swapped)
+    assert not annotations.fins_flipped(make(), make())
 
 
 def test_save_and_load_round_trip(tmp_path):
@@ -63,7 +105,7 @@ def test_sample_keeps_species_proportions_and_is_repeatable():
 
 
 def test_split_never_separates_annotations_of_the_same_photo():
-    items = annotations.load(ANNOTATIONS_FILE)
+    items = annotations.load(DEFINITIVE)  # contiene 213 foto ripetute
     train, test = annotations.split(items)
     assert len(train) + len(test) == len(items)
     assert not {i.key for i in train} & {i.key for i in test}

@@ -23,6 +23,13 @@ class Rect:
         return (self.x < other.x + other.width and other.x < self.x + self.width
                 and self.y < other.y + other.height and other.y < self.y + self.height)
 
+    def iou(self, other):
+        """Area in comune divisa per area totale: 1 se coincidono, 0 se sono separati."""
+        width = min(self.x + self.width, other.x + other.width) - max(self.x, other.x)
+        height = min(self.y + self.height, other.y + other.height) - max(self.y, other.y)
+        common = max(width, 0) * max(height, 0)
+        return common / (self.width * self.height + other.width * other.height - common)
+
     def crop(self, image):
         """Ritaglia il rettangolo da un array (righe, colonne, ...)."""
         x0, y0 = max(0, int(self.x)), max(0, int(self.y))
@@ -124,6 +131,48 @@ def problems(item, image_size=None):
     if counts["fish"] == counts["non_fish"] == 1 and item.get("fish").overlaps(item.get("non_fish")):
         found.append("fish e non_fish si sovrappongono")
     return found
+
+
+def fins_flipped(first, second):
+    """Vero se due annotazioni dello stesso pesce scambiano pinna superiore e inferiore."""
+    def side(item):
+        head, tail, up, low = (item.get(name) for name in POINT_CLASSES)
+        return ((head.x - tail.x) * (low.y - up.y) - (head.y - tail.y) * (low.x - up.x)) > 0
+
+    return side(first) != side(second)
+
+
+def merge(items, same_fish_iou=0.2):
+    """Tiene una sola annotazione per pesce. Restituisce (annotazioni, scartate).
+
+    scartate è una lista di coppie (scartata, tenuta). Tra due annotazioni dello stesso
+    pesce vince l'ultima: nel file del 2016 è quella coerente con le altre foto YFT.
+    Pesci diversi nella stessa foto restano voci separate; un non_fish che copre un
+    altro pesce viene sostituito con quello di un'altra voce, o tolto se non ce n'è uno valido.
+    """
+    kept, discarded = defaultdict(list), []
+    for item in reversed(items):
+        fish = item.get("fish")
+        same = next((other for other in kept[item.key]
+                     if fish.iou(other.get("fish")) >= same_fish_iou), None)
+        if same:
+            discarded.append((item, same))
+        else:
+            kept[item.key].append(item)
+
+    fixed = {}
+    for group in kept.values():
+        fishes = [item.get("fish") for item in group]
+        backgrounds = [shape for item in group for shape in item.shapes
+                       if shape.name == "non_fish" and not any(map(shape.overlaps, fishes))]
+        for item in group:
+            background = [shape for shape in item.shapes if shape.name == "non_fish"]
+            if len(group) > 1 and not all(shape in backgrounds for shape in background):
+                others = [shape for shape in item.shapes if shape.name != "non_fish"]
+                fixed[id(item)] = item.with_shapes(others + backgrounds[:1])
+            else:
+                fixed[id(item)] = item
+    return [fixed[id(item)] for item in items if id(item) in fixed], discarded[::-1]
 
 
 def sample(items, fraction, seed=0):

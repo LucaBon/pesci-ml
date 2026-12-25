@@ -32,6 +32,7 @@ export PESCI_IMAGES_DIR=/percorso/train
 
 ```bash
 python -m pesci check                        # controlla le annotazioni (e le foto, se ci sono)
+python -m pesci merge uniche.json            # tiene una sola annotazione per pesce
 python -m pesci show ALB/img_00003.jpg       # mostra annotazioni e foto passaporto
 python -m pesci sample 0.1 piccolo.json      # estrae il 10% di ogni specie
 python -m pesci train --epochs 10            # addestra e stampa la matrice di confusione
@@ -47,7 +48,7 @@ Tutti accettano `--annotations` e `--images`.
 | `pesci/annotations.py` | Lettura, controllo, campionamento e divisione delle annotazioni |
 | `pesci/transforms.py` | Foto passaporto, specchiature e variazioni casuali |
 | `pesci/dataset.py`, `model.py`, `training.py` | Dataset, rete e addestramento in PyTorch |
-| `annotations/` | Annotazioni; il file di riferimento è `ALL_clean_definitive.json` |
+| `annotations/` | Annotazioni; il file di riferimento è `ALL_merged.json` ([dettagli](annotations/README.md)) |
 | `legacy/` | Codice del 2016 non ancora riscritto |
 
 ## Limiti attuali
@@ -55,5 +56,4 @@ Tutti accettano `--annotations` e `--images`.
 - La foto passaporto usa le annotazioni manuali: non si può ancora classificare una foto nuova.
 - Il modello addestrato non viene salvato.
 - Non ci sono annotazioni NoF, quindi quella classe non viene appresa.
-- 213 foto YFT sono annotate due volte. Restano dalla stessa parte della divisione training/test.
 - Foto della stessa barca possono stare sia in training sia in test: l'accuratezza può risultare ottimistica.

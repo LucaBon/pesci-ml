@@ -1,4 +1,4 @@
-"""Comandi: python -m pesci {check,sample,show,train}."""
+"""Comandi: python -m pesci {check,merge,sample,show,train}."""
 import argparse
 import sys
 from collections import Counter
@@ -40,6 +40,16 @@ def check(args):
         annotations.save(good, args.output)
         print(f"Annotazioni corrette salvate in {args.output}")
     return 1 if bad else 0
+
+
+def merge(args):
+    merged, discarded = annotations.merge(annotations.load(args.annotations))
+    annotations.save(merged, args.output)
+    print(f"{len(merged)} annotazioni salvate in {args.output}, {len(discarded)} doppie scartate")
+    flipped = [kept.key for item, kept in discarded if annotations.fins_flipped(item, kept)]
+    if flipped:
+        print(f"Da rivedere, pinne scambiate tra i due annotatori ({len(flipped)}): "
+              + ", ".join(flipped))
 
 
 def sample(args):
@@ -91,6 +101,11 @@ def main(argv=None):
     command = commands.add_parser("check", parents=[common], help="controlla le annotazioni")
     command.add_argument("--output", type=Path, help="salva qui solo quelle corrette")
     command.set_defaults(run=check)
+
+    command = commands.add_parser("merge", parents=[common],
+                                  help="tiene una sola annotazione per pesce")
+    command.add_argument("output", type=Path)
+    command.set_defaults(run=merge)
 
     command = commands.add_parser("sample", parents=[common], help="estrae un sottoinsieme")
     command.add_argument("fraction", type=float)
