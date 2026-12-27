@@ -122,7 +122,7 @@ def test_commands(photos, capsys):
     assert len(annotations.load(folder / "half.json")) == 16
     assert main(["train-passport", *options, *split, "--epochs", "1"]) == 0
     assert main(["train", *options, *split, "--epochs", "1", "--detector-epochs", "1",
-                 "--backbone", "resnet10t", "--no-pretrained",
+                 "--backbone", "resnet10t", "--no-pretrained", "--main-only",
                  "--output", model]) == 0
     assert capsys.readouterr().out.count("Matrice di confusione") == 2
 

@@ -4,7 +4,8 @@ import pytest
 
 from pesci import annotations
 from pesci.annotations import ImageAnnotation, Point, Rect
-from pesci.config import ANNOTATIONS_FILE, LABELS, ROOT
+from pesci.config import ANNOTATIONS_FILE, IGNORED_FILE, LABELS, OTHER_FISH_FILE, ROOT
+from scripts import apply_review
 
 
 def make(species="ALB", filename="img_1.jpg", **changes):
@@ -19,7 +20,8 @@ def test_labels_are_the_original_classifier_ones():
                       "NoF": 4, "OTHER": 5, "SHARK": 6, "YFT": 7}
 
 
-ALL_FILES = sorted((ROOT / "annotations").glob("*.json")) + sorted(
+ALL_FILES = [ROOT / "annotations" / f"{name}.json" for name in (
+    "ALL", "ALL_clean", "ALL_clean_definitive", "ALL_merged", "ALL_reviewed", "other_fish")] + sorted(
     (ROOT / "annotations" / "sparse annotations").glob("*.json"))
 
 
@@ -32,6 +34,7 @@ def test_every_repository_file_loads(path):
     assert [i.key for i in items] == ["/".join(r["filename"].split("/")[-2:]) for r in raw]
 
 
+MERGED = ROOT / "annotations" / "ALL_merged.json"
 DEFINITIVE = ROOT / "annotations" / "ALL_clean_definitive.json"
 
 
@@ -42,11 +45,50 @@ def test_definitive_file_has_no_problems():
 def test_merged_file_is_the_merge_of_the_definitive_one():
     items = annotations.load(DEFINITIVE)
     merged, discarded = annotations.merge(items)
-    assert annotations.load(ANNOTATIONS_FILE) == merged
+    assert annotations.load(MERGED) == merged
     assert (len(items), len(merged), len(discarded)) == (3519, 3311, 208)
     assert {i.key for i in items} == {i.key for i in merged}
-    # In questa foto ogni non_fish copriva l'altro pesce: manca finché non lo si riannota.
-    assert [i.key for i in merged if annotations.problems(i)] == ["YFT/img_03313.jpg"] * 2
+    assert not any(annotations.problems(i) for i in merged)
+
+
+def test_reviewed_files_come_from_the_review():
+    with open(apply_review.REVIEW, encoding="utf-8") as source:
+        items, other, ignored = apply_review.apply(annotations.load(MERGED), json.load(source))
+    assert annotations.load(ANNOTATIONS_FILE) == items
+    assert annotations.load(OTHER_FISH_FILE) == other
+    assert sum(map(len, annotations.load_ignored(IGNORED_FILE).values())) == len(ignored)
+    assert not any(annotations.problems(i) for i in items)
+    assert not any(item.species == "NoF" for item in items + other)
+
+
+def corrected(**change):
+    item = make()
+    head = item.get("head")
+    review = {"corrections": [{"photo": item.key, "head_before": [head.x, head.y],
+                               "conf": "high", **change}], "other_fish": []}
+    return apply_review.apply([item], review)
+
+
+def test_corrections():
+    before, (main, other, _) = make(), corrected(flip=True, swap=True)
+    after = main[0]
+    for one, two in (("head", "tail"), ("up_fin", "low_fin")):
+        old, new = before.get(one), after.get(two)
+        assert (old.x, old.y) == (new.x, new.y)
+    assert other == [] and after.get("fish") == before.get("fish")
+
+    assert corrected(remove=True) == ([], [], [])
+    assert corrected(flip=True, conf="low")[0] == [before]
+    # Un pesce di specie diversa dall'etichetta non va insegnato al classificatore.
+    main, other, _ = corrected(visible_species="YFT")
+    assert main == [] and other == [before]
+
+
+def test_points_moved_to_another_fish_keep_the_side():
+    (item,), _, _ = corrected(points={"head": [245, 230], "tail": [212, 230]}, size=[246, 400])
+    assert item.get("up_fin").y < 230 < item.get("low_fin").y
+    fish = item.get("fish")
+    assert fish.x < 212 and fish.x + fish.width == 246
 
 
 def test_iou():

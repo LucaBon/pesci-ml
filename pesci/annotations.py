@@ -2,6 +2,7 @@
 
 Coordinate: x cresce verso destra, y verso il basso, in pixel della foto originale.
 """
+import csv
 import json
 import random
 from collections import Counter, defaultdict
@@ -108,11 +109,23 @@ def save(items, path):
         json.dump(data, target, indent=4)
 
 
+def load_ignored(path):
+    """Pesci visibili solo in parte: per ogni foto una lista di ((testa x, y), (coda x, y))."""
+    found = defaultdict(list)
+    with open(path, newline="", encoding="utf-8") as source:
+        for row in csv.DictReader(source):
+            found[row["photo"]].append(((float(row["head_x"]), float(row["head_y"])),
+                                        (float(row["tail_x"]), float(row["tail_y"]))))
+    return dict(found)
+
+
 def problems(item, image_size=None):
     """Elenca i problemi di una foto. image_size è (larghezza, altezza), se nota."""
     found = []
     counts = Counter(shape.name for shape in item.shapes)
     for name in RECT_CLASSES + POINT_CLASSES:
+        if name == "non_fish" and counts[name] == 0:
+            continue  # facoltativo: nessun modello lo usa
         if counts[name] != 1:
             found.append(f"{name}: {counts[name]} annotazioni invece di 1")
 

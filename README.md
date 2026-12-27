@@ -8,7 +8,7 @@ per una competizione Kaggle. Le classi sono ALB, BET, DOL, LAG, NoF (nessun pesc
 Ci sono due classificatori:
 
 - **sequenza completa** (`train`, `predict`): classifica foto nuove, NoF comprese, in quattro passi:
-  1. un rilevatore trova il pesce con testa, coda e pinne;
+  1. un rilevatore trova il pesce con testa, coda e pinne (impara da tutti i pesci di ogni foto);
   2. il pesce viene ritagliato e raddrizzato, con la testa a destra;
   3. i colori del ritaglio vengono corretti in base alla foto intera;
   4. una rete pre-addestrata su ImageNet riconosce la specie, mentre NoF dipende dal punteggio del rilevatore;
@@ -50,6 +50,8 @@ python -m pesci predict cartella/ esito.csv  # probabilità di ogni classe, nel 
 `python -m pesci COMANDO --help` elenca le opzioni. Il primo `train` scarica i pesi ImageNet da Hugging Face;
 senza accesso si può indicare un file già scaricato con `--pretrained-file`.
 
+`train` usa anche `other_fish.json` e `ignored.csv`: con un proprio file `--annotations` va aggiunto `--main-only`.
+
 ## Struttura
 
 | Percorso | Contenuto |
@@ -61,7 +63,7 @@ senza accesso si può indicare un file già scaricato con `--pretrained-file`.
 | `pesci/detector.py` | Rilevatore del pesce |
 | `pesci/pipeline.py` | Sequenza completa, dalla foto alla specie |
 | `pesci/dataset.py`, `model.py`, `training.py` | Dataset, classificatori e addestramento in PyTorch |
-| `annotations/` | Annotazioni; il file di riferimento è `ALL_merged.json` ([dettagli](annotations/README.md)) |
+| `annotations/` | Annotazioni; il file di riferimento è `ALL_reviewed.json` ([dettagli](annotations/README.md)) |
 | `legacy/` | Codice del 2016 non ancora riscritto |
 
 ## Divisione training/test

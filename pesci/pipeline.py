@@ -40,18 +40,25 @@ class Pipeline(nn.Module):
         options = {"pretrained": pretrained, "pretrained_file": pretrained_file}
         return cls(FishDetector(backbone, **options), CropNet(backbone, **options))
 
-    def fit(self, photos, items, images_dir, detector_epochs=6, epochs=5, seed=0, log=print):
-        """Addestra i due modelli sulle foto indicate; items sono le annotazioni di tutte le foto."""
+    def fit(self, photos, items, images_dir, other=(), ignored=None, detector_epochs=6, epochs=5, seed=0,
+            log=print):
+        """Addestra i due modelli sulle foto indicate; items sono le annotazioni di tutte le foto.
+
+        other contiene gli altri pesci delle stesse foto: li usa solo il rilevatore, perché la loro
+        specie può essere diversa dall'etichetta della foto. ignored contiene i pesci visibili
+        solo in parte (vedi annotations.load_ignored).
+        """
+        ignored = ignored or {}
         keys = {photo.key for photo in photos}
         items = [item for item in items if item.key in keys]
         points = {}
-        for item in items:
-            points.setdefault(item.key, fish_points(item))
+        for item in [*items, *(item for item in other if item.key in keys)]:
+            points.setdefault(item.key, []).append(fish_points(item))
         # Una foto con un pesce non annotato insegnerebbe al rilevatore che lì non c'è nulla.
         usable = [p for p in photos if p.label == NOF or p.key in points]
         train_detector(self.detector, FishDataset(
-            [images_dir / p.key for p in usable], [points.get(p.key) for p in usable],
-            self.detector.settings["size"], training=True, seed=seed), epochs=detector_epochs, log=log)
+            [images_dir / p.key for p in usable], [points.get(p.key, []) for p in usable],
+            [ignored.get(p.key, []) for p in usable], self.detector.settings["size"], training=True, seed=seed), epochs=detector_epochs, log=log)
 
         labels = [item.label for item in items]
         crops = CropDataset([item.path(images_dir) for item in items], map(fish_points, items),

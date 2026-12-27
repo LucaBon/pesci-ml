@@ -3,7 +3,9 @@ import os
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-ANNOTATIONS_FILE = ROOT / "annotations" / "ALL_merged.json"
+ANNOTATIONS_FILE = ROOT / "annotations" / "ALL_reviewed.json"
+OTHER_FISH_FILE = ROOT / "annotations" / "other_fish.json"
+IGNORED_FILE = ROOT / "annotations" / "ignored.csv"
 
 MODEL_FILE = ROOT / "models" / "pesci.pt"
 SPLITS_FILE = ROOT / "annotations" / "splits.csv"

@@ -18,23 +18,35 @@ from .training import fast_bfloat16
 
 STRIDE = 8
 SIZE = (384, 224)
+EMPTY, FISH, IGNORED = 0, 1, 2
 
 
 def fish_points(item):
-    """Testa, coda, pinna superiore e inferiore di un'annotazione (4 x 2, in pixel)."""
+    """Testa, coda, pinna superiore e inferiore di un'annotazione (4 x 2, in pixel).
+
+    Le pinne sono NaN negli altri pesci di cui non si distinguono dorso e ventre.
+    """
+    names = {shape.name for shape in item.shapes}
+    if names.isdisjoint(("up_fin", "low_fin")):
+        head, tail = item.get("head"), item.get("tail")
+        return np.array([(head.x, head.y), (tail.x, tail.y), *[(np.nan, np.nan)] * 2], np.float32)
     return np.array([(p.x, p.y) for p in map(item.get, POINT_CLASSES)], dtype=np.float32)
 
 
 class FishDataset(Dataset):
-    """Foto e punti del pesce, in pixel della foto ridimensionata a size.
+    """Foto e punti dei pesci, in pixel della foto ridimensionata a size.
 
-    points ha un elemento per foto: un array 4 x 2 in pixel della foto originale,
-    oppure None se la foto non contiene pesci.
+    points e ignored hanno un elemento per foto, in pixel della foto originale: la lista dei
+    pesci (4 x 2) e quella dei pesci visibili solo in parte (testa e coda, 2 x 2), sui quali
+    il rilevatore non viene né premiato né punito. Una foto senza pesci ha liste vuote.
+    Restituisce (foto, punti K x 4 x 2, tipo K), con tipo FISH, IGNORED o EMPTY.
     """
 
-    def __init__(self, paths, points=None, size=SIZE, training=False, seed=0):
+    def __init__(self, paths, points=None, ignored=None, size=SIZE, training=False, seed=0):
         self.paths = list(paths)
-        self.points = [None] * len(self.paths) if points is None else list(points)
+        self.points = [[] for _ in self.paths] if points is None else list(points)
+        self.ignored = [[] for _ in self.paths] if ignored is None else list(ignored)
+        self.slots = max([1] + [len(a) + len(b) for a, b in zip(self.points, self.ignored)])
         self.size = tuple(size)
         self.training = training
         self.rng = np.random.default_rng(seed)
@@ -49,16 +61,24 @@ class FishDataset(Dataset):
                 self._cache[index] = image.size, np.asarray(
                     image.convert("RGB").resize(self.size, Image.Resampling.BILINEAR))
         original, image = self._cache[index]
-        points = self.points[index]
-        present = points is not None
-        points = points * np.divide(self.size, original) if present else np.zeros((4, 2))
+        fishes, ignored = self.points[index], self.ignored[index]
+        points = np.zeros((self.slots, 4, 2))
+        kind = np.full(self.slots, EMPTY)
+        for slot, fish in enumerate(fishes):
+            points[slot], kind[slot] = fish, FISH
+        for slot, ends in enumerate(ignored, len(fishes)):
+            points[slot, :2], kind[slot] = ends, IGNORED
+        points *= np.divide(self.size, original)
         if self.training:
-            image, points = transforms.augment_photo(
-                image, self.rng, max_degrees=25, max_zoom=0.3, points=points)
-            centre = points[:2].mean(0)
-            present = present and bool((centre >= 0).all() and (centre < self.size).all())
+            image, flat = transforms.augment_photo(
+                image, self.rng, max_degrees=25, max_zoom=0.3, points=points.reshape(-1, 2))
+            points = flat.reshape(points.shape)
+            centre = points[:, :2].mean(1)
+            outside = ~((centre >= 0) & (centre < self.size)).all(1)
+            # Il centro è uscito dalla foto, ma una parte del pesce può essere ancora visibile.
+            kind[outside & (kind == FISH)] = IGNORED
         return (torch.from_numpy(image.copy()).permute(2, 0, 1).float() / 255,
-                torch.from_numpy(np.asarray(points, dtype=np.float32)), present)
+                torch.from_numpy(points.astype(np.float32)), torch.from_numpy(kind))
 
 
 class FishDetector(nn.Module):
@@ -97,31 +117,49 @@ def _cell_centres(height, width, device):
     return (torch.stack((x, y)).float() + 0.5) * STRIDE
 
 
-def detection_loss(scores, offsets, points, present):
-    """Focal loss di CenterNet sui centri, più errore dei punti relativo alla lunghezza del pesce."""
+def detection_loss(scores, offsets, points, kind):
+    """Focal loss di CenterNet sui centri, più errore dei punti relativo alla lunghezza del pesce.
+
+    points è N x K x 4 x 2, kind è N x K. Ogni cella positiva impara i punti del pesce più vicino.
+    """
     cells = _cell_centres(*scores.shape[-2:], scores.device)
-    centre = points[:, :2].mean(1)
-    length = (points[:, 0] - points[:, 1]).norm(dim=1).clamp(min=4 * STRIDE)
-    distance = (cells[None] - centre[:, :, None, None]).norm(dim=1) / length[:, None, None]
-    target = torch.exp(-(distance / 0.12) ** 2 / 2) * present[:, None, None]
+    fish, ignored = (kind == FISH)[:, :, None, None], (kind == IGNORED)[:, :, None, None]
+    head, tail = points[:, :, 0], points[:, :, 1]
+    centre = (head + tail) / 2
+    length = (head - tail).norm(dim=2).clamp(min=4 * STRIDE)[:, :, None, None]
+    distance = (cells - centre[..., None, None]).norm(dim=2) / length
     # La cella più vicina al centro, e quelle entro il 10% della lunghezza, sono positive.
-    nearest = distance == distance.amin((1, 2), keepdim=True)
-    positive = (nearest | (distance < 0.1)) & present[:, None, None]
+    nearest = distance == distance.amin((2, 3), keepdim=True)
+    candidate = (nearest | (distance < 0.1)) & fish
+    positive = candidate.any(1)
+    target = (torch.exp(-(distance / 0.12) ** 2 / 2) * fish).amax(1)
+
+    # Attorno a un pesce visibile solo in parte lo sfondo non conta.
+    axis = (tail - head)[..., None, None]
+    offset = cells - head[..., None, None]
+    along = ((offset * axis).sum(2) / (axis ** 2).sum(2).clamp(min=1e-6)).clamp(0, 1)
+    apart = (offset - along[:, :, None] * axis).norm(dim=2)
+    negative = ~positive & ~((apart < 0.25 * length) & ignored).any(1)
 
     log_p, log_not_p, p = F.logsigmoid(scores), F.logsigmoid(-scores), scores.sigmoid()
     per_photo = positive.sum((1, 2)).clamp(min=1)
     good = ((1 - p) ** 2 * log_p * positive).sum((1, 2)) / per_photo
-    bad = ((1 - target) ** 4 * p ** 2 * log_not_p * ~positive).sum((1, 2))
+    fishes = fish.sum((1, 2, 3)).clamp(min=1)
+    bad = ((1 - target) ** 4 * p ** 2 * log_not_p * negative).sum((1, 2)) / fishes
     focal = -(good + bad).mean()
 
+    owner = torch.where(candidate, distance, torch.inf).argmin(1)
+    rows = torch.arange(len(points), device=points.device)[:, None, None]
+    wanted = points[rows, owner].permute(0, 3, 4, 1, 2)
     predicted = offsets.unflatten(1, (4, 2)) * STRIDE + cells[None, None]
-    error = (predicted - points[:, :, :, None, None]).abs() / length[:, None, None, None, None]
+    known = ~wanted.isnan()  # di alcuni pesci non si sa dove siano le pinne
+    error = (predicted - torch.where(known, wanted, 0)).abs() * known / length[rows, owner].permute(0, 3, 4, 1, 2)
     # Le pinne servono solo per sapere qual è il lato superiore: pesano meno.
     weight = error.new_tensor((1.0, 1.0, 0.5, 0.5)).view(1, 4, 1, 1, 1)
     error = (F.smooth_l1_loss(error, torch.zeros_like(error), reduction="none", beta=0.05)
              * weight).sum((1, 2))
     located = (error * positive).sum((1, 2)) / per_photo
-    return focal + 2 * located.sum() / present.sum().clamp(min=1)
+    return focal + 2 * located.sum() / positive.any((1, 2)).sum().clamp(min=1)
 
 
 def train_detector(model, dataset, epochs=8, batch_size=16, lr=1e-3, log=print):
@@ -136,10 +174,10 @@ def train_detector(model, dataset, epochs=8, batch_size=16, lr=1e-3, log=print):
     for epoch in range(1, epochs + 1):
         model.train()
         total, seen = 0.0, 0
-        for images, points, present in loader:
+        for images, points, kind in loader:
             with torch.autocast(device.type, torch.bfloat16, enabled=autocast):
                 outputs = model(images.to(device))
-            loss = detection_loss(*outputs, points.to(device), present.to(device))
+            loss = detection_loss(*outputs, points.to(device), kind.to(device))
             optimizer.zero_grad()
             loss.backward()
             nn.utils.clip_grad_norm_(model.parameters(), 5.0)

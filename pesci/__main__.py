@@ -5,7 +5,8 @@ from collections import Counter
 from pathlib import Path
 
 from . import annotations, splits
-from .config import ANNOTATIONS_FILE, CLASSES, IMAGES_DIR, MODEL_FILE, SPLITS_FILE
+from .config import (ANNOTATIONS_FILE, CLASSES, IGNORED_FILE, IMAGES_DIR, MODEL_FILE,
+                     OTHER_FISH_FILE, SPLITS_FILE)
 
 
 def check(args):
@@ -107,6 +108,8 @@ def train(args):
     model = Pipeline.create(args.backbone, pretrained=not args.no_pretrained,
                             pretrained_file=args.pretrained_file).to(_device())
     model.fit(training, annotations.load(args.annotations), args.images,
+              [] if args.main_only else annotations.load(OTHER_FISH_FILE),
+              None if args.main_only else annotations.load_ignored(IGNORED_FILE),
               detector_epochs=args.detector_epochs, epochs=args.epochs, seed=args.seed)
     if args.output:
         model.save(args.output)
@@ -188,6 +191,8 @@ def main(argv=None):
 
     command = commands.add_parser("train", parents=[common, training],
                                   help="addestra rilevatore e classificatore")
+    command.add_argument("--main-only", action="store_true",
+                         help="non usa other_fish.json e ignored.csv: serve con annotazioni proprie")
     command.add_argument("--all", action="store_true", help="usa tutte le foto, senza test")
     command.add_argument("--output", type=Path, help="salva qui il modello, es. models/pesci.pt")
     command.add_argument("--detector-epochs", type=int, default=6)
