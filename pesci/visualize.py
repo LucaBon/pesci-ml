@@ -4,7 +4,8 @@ from matplotlib.patches import Rectangle
 
 from .annotations import Rect
 from .dataset import read_image
-from .transforms import passport
+from .detector import fish_points
+from .transforms import fish_crop, passport
 
 STYLES = {"fish": ("yellow", None), "non_fish": ("orange", None), "head": ("green", "o"),
           "tail": ("red", "x"), "up_fin": ("red", "^"), "low_fin": ("pink", "v")}
@@ -23,8 +24,12 @@ def figure(item, images_dir):
             left.scatter(shape.x, shape.y, color=color, marker=marker, label=shape.name)
     left.legend()
     left.set_title(item.key)
-    right.imshow(passport(image, item))
-    right.set_title("Foto passaporto")
+    if any(shape.name == "up_fin" for shape in item.shapes):
+        right.imshow(passport(image, item))
+        right.set_title("Foto passaporto")
+    else:
+        right.imshow(fish_crop(image, fish_points(item)))
+        right.set_title("Ritaglio (dorso e ventre non distinti)")
     return fig
 
 

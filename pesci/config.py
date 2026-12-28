@@ -18,4 +18,5 @@ CLASSES = ("ALB", "BET", "DOL", "LAG", "NoF", "OTHER", "SHARK", "YFT")
 LABELS = {name: index for index, name in enumerate(CLASSES)}
 
 RECT_CLASSES = ("fish", "non_fish")
-POINT_CLASSES = ("head", "tail", "up_fin", "low_fin")
+FINS = ("up_fin", "low_fin")
+POINT_CLASSES = ("head", "tail", *FINS)

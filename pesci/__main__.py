@@ -129,8 +129,10 @@ def train_passport(args):
     if not args.images.is_dir():
         raise FileNotFoundError(f"Cartella delle foto non trovata: {args.images}")
     torch.manual_seed(args.seed)
-    training, test = splits.split(
-        annotations.load(args.annotations), splits.load(args.splits), args.test_fold)
+    # Senza le pinne la foto passaporto non si può raddrizzare.
+    items = [item for item in annotations.load(args.annotations)
+             if any(shape.name == "up_fin" for shape in item.shapes)]
+    training, test = splits.split(items, splits.load(args.splits), args.test_fold)
     print(f"Training: {len(training)} pesci, test: {len(test)}")
     model = FishNet().to(_device())
     fit(model, PassportDataset(training, args.images, training=True, seed=args.seed),

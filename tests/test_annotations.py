@@ -84,6 +84,20 @@ def test_corrections():
     assert main == [] and other == [before]
 
 
+def test_other_fish_teach_the_species_only_when_recognised():
+    found = {"photo": "ALB/img_1.jpg", "conf": "high", "head": [50, 50], "tail": [10, 50],
+             "size": [100, 100]}
+    review = {"corrections": [], "other_fish": [found]}
+    main, other, _ = apply_review.apply([], review)
+    assert main == [] and len(other) == 1
+    found["species_ok"] = True
+    main, other, _ = apply_review.apply([], review)
+    assert other == [] and [i.species for i in main] == ["ALB"]
+    assert annotations.problems(main[0]) == []  # le pinne possono mancare, ma solo insieme
+    one_fin = main[0].with_shapes([*main[0].shapes, annotations.Point("up_fin", 30, 45)])
+    assert annotations.problems(one_fin) == ["low_fin: 0 annotazioni invece di 1"]
+
+
 def test_points_moved_to_another_fish_keep_the_side():
     (item,), _, _ = corrected(points={"head": [245, 230], "tail": [212, 230]}, size=[246, 400])
     assert item.get("up_fin").y < 230 < item.get("low_fin").y

@@ -9,7 +9,7 @@ from collections import Counter, defaultdict
 from dataclasses import dataclass, replace
 from pathlib import Path
 
-from .config import LABELS, POINT_CLASSES, RECT_CLASSES
+from .config import FINS, LABELS, POINT_CLASSES, RECT_CLASSES
 
 
 @dataclass(frozen=True)
@@ -126,6 +126,8 @@ def problems(item, image_size=None):
     for name in RECT_CLASSES + POINT_CLASSES:
         if name == "non_fish" and counts[name] == 0:
             continue  # facoltativo: nessun modello lo usa
+        if name in FINS and not counts["up_fin"] and not counts["low_fin"]:
+            continue  # dorso e ventre non si distinguono
         if counts[name] != 1:
             found.append(f"{name}: {counts[name]} annotazioni invece di 1")
 

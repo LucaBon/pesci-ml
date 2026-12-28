@@ -1,8 +1,8 @@
 """Applica annotations/review.json ad ALL_merged.json: python -m scripts.apply_review
 
 Scrive in annotations/:
-- ALL_reviewed.json: il pesce principale di ogni foto, corretto. Insegna la specie al classificatore;
-- other_fish.json: gli altri pesci, e quelli di specie diversa dall'etichetta. Li usa solo il rilevatore;
+- ALL_reviewed.json: i pesci della specie indicata dall'etichetta. Insegnano la specie al classificatore;
+- other_fish.json: i pesci di specie diversa, dubbia o non riconoscibile. Li usa solo il rilevatore;
 - ignored.csv: i pesci visibili solo in parte, sui quali il rilevatore non viene valutato.
 """
 import csv
@@ -13,11 +13,10 @@ import numpy as np
 
 from pesci import annotations
 from pesci.annotations import Point, Rect
-from pesci.config import IGNORED_FILE, ANNOTATIONS_FILE, OTHER_FISH_FILE, ROOT
+from pesci.config import ANNOTATIONS_FILE, FINS, IGNORED_FILE, OTHER_FISH_FILE, ROOT
 
 SOURCE = ROOT / "annotations" / "ALL_merged.json"
 REVIEW = ROOT / "annotations" / "review.json"
-FINS = ("up_fin", "low_fin")
 
 
 def _side(points):
@@ -79,7 +78,7 @@ def _same_fish(head, tail, item):
 
 
 def apply(items, review):
-    """Restituisce (principali, altri pesci, righe di ignored.csv)."""
+    """Restituisce (pesci della specie dell'etichetta, altri pesci, righe di ignored.csv)."""
     changes = {(c["photo"], *c["head_before"]): c for c in review["corrections"]}
     main, other, ignored = [], [], []
     for item in items:
@@ -113,7 +112,8 @@ def apply(items, review):
         item = annotations.ImageAnnotation(species, filename, (
             _bounds(points, found["size"]), *(Point(name, *map(float, xy)) for name, xy in points.items())))
         known[item.key].append(item)
-        other.append(item)
+        # species_ok: riconosciuto senza vedere l'etichetta, e coincide con l'etichetta.
+        (main if found.get("species_ok") else other).append(item)
     return main, other, ignored
 
 
@@ -127,7 +127,7 @@ def main():
         writer = csv.writer(target, lineterminator="\n")
         writer.writerow(("photo", "head_x", "head_y", "tail_x", "tail_y"))
         writer.writerows(ignored)
-    print(f"{len(items)} pesci principali, {len(other)} altri pesci, {len(ignored)} parziali")
+    print(f"{len(items)} pesci della specie indicata, {len(other)} altri pesci, {len(ignored)} parziali")
 
 
 if __name__ == "__main__":
