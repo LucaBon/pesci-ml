@@ -37,7 +37,7 @@ class CropNet(nn.Module):
     pretrained_file permette di usare pesi già scaricati, dove Hugging Face non è raggiungibile.
     """
 
-    def __init__(self, backbone="resnet18d", size=(272, 136), pretrained=True,
+    def __init__(self, backbone="resnet18d", size=(400, 200), pretrained=True,
                  pretrained_file=None):
         super().__init__()
         self.settings = {"backbone": backbone, "size": tuple(size)}

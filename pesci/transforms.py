@@ -155,7 +155,7 @@ def normalize_colors(image, reference=None):
     return np.clip((image - mean) / deviation * 60 + 118, 0, 255).astype(np.uint8)
 
 
-def fish_crop(image, points, size=(272, 136), length=1.2):
+def fish_crop(image, points, size=(400, 200), length=1.2):
     """Pesce orizzontale, testa a destra e pinna superiore in alto, senza deformazioni.
 
     points contiene testa, coda, pinna superiore e pinna inferiore (4 x 2, in pixel).

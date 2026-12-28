@@ -53,10 +53,10 @@ class CropDataset(Dataset):
     """Pesci ritagliati e raddrizzati a partire dai 4 punti; senza labels l'etichetta è -1.
 
     In training si tiene in memoria un ritaglio 1,5 volte più largo, da cui ogni volta se ne
-    estrae uno casuale: circa 850 MB per 3.300 pesci.
+    estrae uno casuale: circa 2 GB per 3.600 pesci.
     """
 
-    def __init__(self, paths, points, labels=None, size=(272, 136), training=False, seed=0):
+    def __init__(self, paths, points, labels=None, size=(400, 200), training=False, seed=0):
         self.paths, self.points = list(paths), list(points)
         self.labels = [-1] * len(self.paths) if labels is None else list(labels)
         self.size = tuple(size)
