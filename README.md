@@ -84,14 +84,23 @@ Validazione sulle 4 parti, 3.777 foto, sempre su barche non viste in training:
 | Rete sulla foto intera (versione precedente) | 2,01 | 31,9% |
 | Senza guardare la foto (frequenze delle specie / sempre ALB) | 1,77 | 45,5% |
 | Sequenza completa, vecchie annotazioni (`ALL_merged.json`) | 1,54 | 50,5% |
-| **Sequenza completa, annotazioni riviste** | **1,55** | **49,5%** |
+| Sequenza completa, annotazioni riviste, un classificatore a 272x136 | 1,55 | 49,5% |
+| **Sequenza attuale: specie ricontrollate, media di 3 classificatori a 400x200** | **1,49** | **50,9%** |
 
-Foto riconosciute per specie: NoF 68%, YFT 63%, ALB 57%, LAG 27%, BET 23%, DOL 21%, OTHER 7%, SHARK 2%.
+Foto riconosciute per specie: NoF 65%, ALB 62%, YFT 60%, DOL 30%, BET 16%, LAG 15%, OTHER 12%, SHARK 0%.
 
-Le ultime due righe sono misurate sulla stessa macchina (CPU) e con lo stesso seme. Con le annotazioni riviste il
-rilevatore distingue meglio le foto senza pesci (AUC da 0,912 a 0,927), il classificatore no; la differenza finale
-rientra nel caso. Un training precedente con le vecchie annotazioni aveva dato 1,45 e 53,9%, non più riottenuti:
-tra un training e l'altro il risultato cambia di diversi centesimi.
+**Le differenze piccole non sono significative.** Riaddestrando solo il classificatore, con gli stessi dati e le stesse
+impostazioni, la log loss è cambiata fino a 0,13. Perciò si usa la media di 3 classificatori. Prove a parità di pesci
+trovati dal rilevatore, 3 training per riga:
+
+| Classificatore | Log loss dei singoli | Media dei singoli | 3 insieme |
+|---|---|---|---|
+| Prima del controllo delle specie, 272x136 | 1,55 / 1,50 / 1,51 | 1,52 | 1,48 |
+| Specie ricontrollate, 272x136 | 1,49 / 1,56 / 1,49 | 1,52 | 1,47 |
+| Specie ricontrollate, 400x200 | 1,43 / 1,56 / 1,49 | 1,50 | 1,45 |
+
+Il controllo delle specie toglie errori visibili ma non cambia il punteggio; il vantaggio dei ritagli più grandi è
+piccolo e non dimostrato. La sequenza attuale dà 1,49 e non 1,45 perché usa anche un rilevatore riaddestrato.
 
 `models/pesci.pt` è addestrato su tutte le foto con le annotazioni riviste.
 
