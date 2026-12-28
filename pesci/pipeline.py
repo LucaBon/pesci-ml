@@ -29,20 +29,26 @@ def combine(fish_scores, species, calibration=CALIBRATION):
 
 
 class Pipeline(nn.Module):
-    def __init__(self, detector, classifier, calibration=CALIBRATION):
+    """Un rilevatore e più classificatori uguali, addestrati con casualità diversa.
+
+    Un solo classificatore cambia molto da un training all'altro: la media è più stabile e precisa.
+    """
+
+    def __init__(self, detector, classifiers, calibration=CALIBRATION):
         super().__init__()
         self.detector = detector
-        self.classifier = classifier
+        self.classifiers = nn.ModuleList(classifiers)
         self.calibration = tuple(calibration)
 
     @classmethod
-    def create(cls, backbone="resnet18d", pretrained=True, pretrained_file=None):
+    def create(cls, backbone="resnet18d", pretrained=True, pretrained_file=None, classifiers=3):
         options = {"pretrained": pretrained, "pretrained_file": pretrained_file}
-        return cls(FishDetector(backbone, **options), CropNet(backbone, **options))
+        return cls(FishDetector(backbone, **options),
+                   [CropNet(backbone, **options) for _ in range(classifiers)])
 
     def fit(self, photos, items, images_dir, other=(), ignored=None, detector_epochs=6, epochs=5, seed=0,
             log=print):
-        """Addestra i due modelli sulle foto indicate; items sono le annotazioni di tutte le foto.
+        """Addestra tutti i modelli sulle foto indicate; items sono le annotazioni di tutte le foto.
 
         other contiene gli altri pesci delle stesse foto: li usa solo il rilevatore, perché la loro
         specie può essere diversa dall'etichetta della foto. ignored contiene i pesci visibili
@@ -62,9 +68,18 @@ class Pipeline(nn.Module):
 
         labels = [item.label for item in items]
         crops = CropDataset([item.path(images_dir) for item in items], map(fish_points, items),
-                            labels, self.classifier.settings["size"], training=True, seed=seed)
-        train(self.classifier, crops, epochs=epochs, lr=5e-4, weight_decay=0.02,
-              weights=class_weights(labels), label_smoothing=0.1, log=log)
+                            labels, self.classifiers[0].settings["size"], training=True, seed=seed)
+        for classifier in self.classifiers:
+            train(classifier, crops, epochs=epochs, lr=5e-4, weight_decay=0.02,
+                  weights=class_weights(labels), label_smoothing=0.1, log=log)
+
+    def species(self, crops):
+        """Media dei classificatori sui ritagli.
+
+        Il rilevatore confonde spesso sopra e sotto: si classificano entrambi i versi.
+        """
+        return torch.stack([predict(classifier, version) for classifier in self.classifiers
+                            for version in (crops, _UpsideDown(crops))]).mean(0)
 
     def predict(self, paths, group=256):
         """Probabilità delle classi, una riga per foto. Lavora a gruppi per non riempire la memoria."""
@@ -73,17 +88,14 @@ class Pipeline(nn.Module):
             chosen = paths[start:start + group]
             scores, points = detect(
                 self.detector, FishDataset(chosen, size=self.detector.settings["size"]))
-            crops = CropDataset(chosen, points, size=self.classifier.settings["size"])
-            # Il rilevatore confonde spesso sopra e sotto: si classificano entrambi i versi.
-            species = (predict(self.classifier, crops)
-                       + predict(self.classifier, _UpsideDown(crops))) / 2
-            rows.append(combine(scores, species, self.calibration))
+            crops = CropDataset(chosen, points, size=self.classifiers[0].settings["size"])
+            rows.append(combine(scores, self.species(crops), self.calibration))
         return torch.cat(rows)
 
     def save(self, path):
         path.parent.mkdir(parents=True, exist_ok=True)
         torch.save({"classes": list(CLASSES), "calibration": self.calibration,
-                    "detector": self.detector.settings, "classifier": self.classifier.settings,
+                    "detector": self.detector.settings, "classifiers": [c.settings for c in self.classifiers],
                     "weights": self.state_dict()}, path)
 
     @classmethod
@@ -92,7 +104,8 @@ class Pipeline(nn.Module):
         if data["classes"] != list(CLASSES):
             raise ValueError(f"{path}: il modello usa classi diverse da quelle attuali")
         model = cls(FishDetector(**data["detector"], pretrained=False),
-                    CropNet(**data["classifier"], pretrained=False), data["calibration"])
+                    [CropNet(**options, pretrained=False) for options in data["classifiers"]],
+                    data["calibration"])
         model.load_state_dict(data["weights"])
         return model.eval()
 
