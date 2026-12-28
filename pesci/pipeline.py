@@ -13,7 +13,7 @@ NOF = LABELS["NoF"]
 # Trasformano i punteggi in probabilità (vedi combine). Sono la media dei valori stimati nella
 # validazione incrociata, su barche che i modelli non avevano visto: sulle foto di training
 # i punteggi sono troppo ottimisti per poterli ricalcolare.
-CALIBRATION = (-3.53, -2.06, 0.905)
+CALIBRATION = (-3.20, -2.01, 0.779)
 
 
 def combine(fish_scores, species, calibration=CALIBRATION):
